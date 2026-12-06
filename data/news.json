@@ -1,6 +1,234 @@
 {
-  "updatedAt": "2026-12-06T02:18:41.536Z",
+  "updatedAt": "2026-12-06T11:47:16.497Z",
   "items": [
+    {
+      "title": "Chromium CVE-2026-87612: Type confusion in V8",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-06T09:28:00.000Z",
+      "summary": "Information published.",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-87612"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A type confusion vulnerability, designated as CVE-2026-87612, has been discovered in the V8 engine of Chromium. Information regarding this security flaw has been publicly released.",
+        "whyItMatters": "Type confusion vulnerabilities in core browser engines like V8 can potentially lead to arbitrary code execution or browser crashes if exploited.",
+        "affected": [
+          "Chromium V8"
+        ],
+        "action": "Update Chromium to the latest patched version when available.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-87612"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Chromium CVE-2026-87587: Use after free in V8",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-06T09:27:49.000Z",
+      "summary": "Information published.",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-87587"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A security vulnerability identified as CVE-2026-87587 involves a use-after-free flaw in the V8 engine of Chromium. Public information regarding this issue has recently been published.",
+        "whyItMatters": "Use-after-free vulnerabilities in core browser components like V8 can potentially lead to arbitrary code execution or browser crashes if exploited.",
+        "affected": [
+          "Chromium"
+        ],
+        "action": "Check for vendor updates and apply patches for Chromium as soon as they become available.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-87587"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-06T09:18:01.000Z",
+      "summary": "Information published.",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2021-24112"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "critical",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "Information has been published regarding CVE-2021-24112, a remote code execution vulnerability affecting .NET Core. No further technical details are provided in the current disclosure.",
+        "whyItMatters": "Remote code execution vulnerabilities allow attackers to run arbitrary code on affected systems, potentially leading to a complete system compromise.",
+        "affected": [
+          ".NET Core"
+        ],
+        "action": "Review vendor advisories for patching and mitigation information.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2021-24112"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-06T09:10:11.000Z",
+      "summary": "Information published.",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2024-21907"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A vulnerability identified as CVE-2024-21907 involves the improper handling of exceptional conditions in the Newtonsoft.Json library. Details regarding the nature of the exploit and potential impact have been publicly released.",
+        "whyItMatters": "This flaw affects a widely used JSON serialization library, potentially exposing applications that rely on it to unexpected operational failures or security bypasses.",
+        "affected": [
+          "Newtonsoft.Json"
+        ],
+        "action": "Review application dependencies and update Newtonsoft.Json to the latest patched version.",
+        "risk": "Medium",
+        "relatedCves": [
+          "CVE-2024-21907"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-06T09:10:05.000Z",
+      "summary": "Information published.",
+      "categories": [
+        "Vulnerability",
+        "Open Source",
+        "Vendor Advisory"
+      ],
+      "tags": [
+        "GitHub"
+      ],
+      "cves": [
+        "CVE-2024-21626"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A container breakout vulnerability, tracked as CVE-2024-21626, affects GitHub environments through process.cwd trickery and leaked file descriptors. The issue allows unauthorized escape from container boundaries.",
+        "whyItMatters": "This vulnerability poses a severe threat by allowing malicious actors to break out of containers and potentially compromise the underlying host system.",
+        "affected": [],
+        "action": "Apply the latest security updates and patches from GitHub immediately.",
+        "risk": "Critical",
+        "relatedCves": [
+          "CVE-2024-21626"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-06T09:07:57.000Z",
+      "summary": "Information published.",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2023-50387"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A vulnerability tracked as CVE-2023-50387 involves DNSSEC verification complexity that can be exploited by attackers. This flaw allows malicious actors to exhaust CPU resources and stall DNS resolvers.",
+        "whyItMatters": "This vulnerability poses a significant threat to internet infrastructure by potentially causing widespread DNS resolution outages.",
+        "affected": [],
+        "action": "Update DNS resolvers according to vendor advisories.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2023-50387"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+      "link": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+      "source": "Help Net Security",
+      "publishedAt": "2026-12-06T09:00:13.000Z",
+      "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian",
+      "categories": [
+        "Incident Response",
+        "AI Security",
+        "Open Source"
+      ],
+      "tags": [
+        "SAP",
+        "GitHub"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "This week's cybersecurity news review covers various industry insights, including an interview with Zurich's CISO on Microsoft 365 and rogue AI projects. It also highlights SAP remaining tight-lipped regarding a breach in its GitHub environment.",
+        "whyItMatters": "It highlights ongoing supply chain and cloud security concerns, including corporate transparency issues following major vendor breaches.",
+        "affected": [],
+        "action": "Monitor vendor advisories for updates on the SAP GitHub breach.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -269,72 +497,6 @@
         "action": "Apply the available patches immediately.",
         "risk": "Critical",
         "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-05T09:17:18.000Z",
-      "summary": "Information published.",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [
-        "CVE-2025-10502"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 2,
-      "aiSummary": {
-        "summary": "A heap buffer overflow vulnerability, tracked as CVE-2025-10502, has been discovered in the ANGLE component of Google Chromium. Public information regarding this security flaw has been published.",
-        "whyItMatters": "Heap buffer overflows in browser components can potentially lead to arbitrary code execution or application crashes if exploited.",
-        "affected": [
-          "Chromium"
-        ],
-        "action": "Update Chromium to the latest patched version.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2025-10502"
-        ],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-05T09:17:09.000Z",
-      "summary": "Information published.",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [
-        "CVE-2024-7533"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 2,
-      "aiSummary": {
-        "summary": "A use-after-free vulnerability, tracked as CVE-2024-7533, has been identified in the Sharing component of Google Chromium. Public information regarding this security flaw has been released.",
-        "whyItMatters": "Use-after-free vulnerabilities can potentially be exploited by attackers to execute arbitrary code or cause application crashes.",
-        "affected": [
-          "Chromium"
-        ],
-        "action": "Update Chromium to the latest patched version.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2024-7533"
-        ],
         "source": "ai"
       }
     },
@@ -2083,34 +2245,6 @@
       }
     },
     {
-      "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
-      "link": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
-      "source": "Help Net Security",
-      "publishedAt": "2026-12-04T07:37:09.000Z",
-      "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past thr",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past thr",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
       "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
       "source": "The Register",
@@ -2851,149 +2985,6 @@
         "action": "No action required; informational.",
         "risk": "News",
         "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
-      "categories": [
-        "Vulnerability",
-        "Cloud",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [
-        "CVE-2026-69515"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Azure"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [
-          "CVE-2026-69515"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-      "categories": [
-        "Vulnerability",
-        "Cloud",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Azure",
-        "SAP"
-      ],
-      "cves": [
-        "CVE-2026-133300"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "critical",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-        "whyItMatters": "Actively exploited or high-impact; treat as urgent.",
-        "affected": [
-          "Azure",
-          "SAP"
-        ],
-        "action": "Patch immediately.",
-        "risk": "Critical",
-        "relatedCves": [
-          "CVE-2026-133300"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [
-        "CVE-2026-118743"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [
-          "CVE-2026-118743"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
-      "categories": [
-        "Vulnerability",
-        "Cloud",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "kev": true,
-      "poc": false,
-      "severity": "critical",
-      "breaking": true,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Azure"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [
-          "CVE-2026-139934"
-        ],
         "source": "heuristic"
       }
     },
@@ -4177,34 +4168,6 @@
       }
     },
     {
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "source": "NCSC UK",
-      "publishedAt": "2026-12-02T12:00:00.000Z",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "categories": [
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Outsourced IT? Make Cyber Essentials easier",
       "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "source": "NCSC UK",
@@ -4222,6 +4185,34 @@
       "readTimeMin": 1,
       "aiSummary": {
         "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+        "whyItMatters": "Background context; no immediate action expected.",
+        "affected": [
+          "Not specified"
+        ],
+        "action": "Review advisory for affected versions and patch on your normal cycle.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "heuristic"
+      }
+    },
+    {
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "source": "NCSC UK",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "categories": [
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
         "whyItMatters": "Background context; no immediate action expected.",
         "affected": [
           "Not specified"
@@ -4787,35 +4778,6 @@
       }
     },
     {
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "source": "NCSC UK",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "categories": [
-        "AI Security",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "NCSC statement on recent post-quantum cryptography research",
       "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "source": "NCSC UK",
@@ -4834,6 +4796,35 @@
       "readTimeMin": 1,
       "aiSummary": {
         "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains",
+        "whyItMatters": "Background context; no immediate action expected.",
+        "affected": [
+          "Not specified"
+        ],
+        "action": "Review advisory for affected versions and patch on your normal cycle.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "heuristic"
+      }
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "NCSC UK",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "categories": [
+        "AI Security",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
         "whyItMatters": "Background context; no immediate action expected.",
         "affected": [
           "Not specified"
