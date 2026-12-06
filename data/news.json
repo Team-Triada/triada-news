@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-05T20:25:03.926Z",
+  "updatedAt": "2026-12-06T02:18:41.536Z",
   "items": [
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-05T20:33:30.000Z",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "categories": [
+        "Vulnerability",
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Analytics platform Mixpanel has disclosed a new security breach caused by threat actors exploiting a vulnerability in a third-party software. The incident resulted in unauthorized access to Mixpanel's internal systems and impacted its customers.",
+        "whyItMatters": "This incident highlights the ongoing supply chain risk where third-party software vulnerabilities can be leveraged to compromise enterprise analytics platforms and customer data.",
+        "affected": [],
+        "action": "Review third-party vendor integrations and monitor Mixpanel account security.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
     {
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
@@ -1225,38 +1252,6 @@
       }
     },
     {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-04T14:15:23.000Z",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "categories": [
-        "Malware",
-        "Threat Intel"
-      ],
-      "tags": [
-        "Chrome"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Threat actors are using a campaign of over 800 YouTube videos to promote malicious Google Chrome extensions targeting Roblox users. Once downloaded, these fraudulent extensions deliver information-stealing malware to compromise victim devices.",
-        "whyItMatters": "This campaign effectively weaponizes popular gaming interests and trusted platforms like YouTube to trick users into installing credential-stealing malware.",
-        "affected": [
-          "Google Chrome extensions",
-          "Roblox players"
-        ],
-        "action": "Avoid downloading unverified Chrome extensions promoted through gaming videos.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
       "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
       "source": "Dark Reading",
@@ -1367,6 +1362,33 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "link": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+      "source": "Check Point Research",
+      "publishedAt": "2026-12-04T14:00:48.000Z",
+      "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users w",
+      "categories": [
+        "Threat Intel",
+        "Research"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Researchers discovered a malicious campaign targeting Roblox players by hiding infostealers within browser extensions. The threat actors used YouTube videos as a distribution vector to lure victims into downloading the malicious extensions.",
+        "whyItMatters": "This campaign demonstrates how popular gaming platforms and social media are actively abused to distribute credential-stealing malware to unsuspecting users.",
+        "affected": [],
+        "action": "Avoid downloading browser extensions promoted through unverified YouTube videos or gaming tutorials.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -5328,6 +5350,34 @@
       }
     },
     {
+      "title": "30th November – Threat Intelligence Report",
+      "link": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+      "source": "Check Point Research",
+      "publishedAt": "2026-11-30T14:54:33.000Z",
+      "summary": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers ",
+      "categories": [
+        "Research"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "The US Air Force's computing platform has been breached by attackers. This event was highlighted in the latest weekly threat intelligence report.",
+        "whyItMatters": "A successful breach of the US Air Force's computing platform poses significant risks to national security and sensitive defense data.",
+        "affected": [
+          "US Air Force computing platform"
+        ],
+        "action": "Investigate the breach and review access controls across defense computing infrastructure.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
       "link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
       "source": "Rapid7",
@@ -5721,69 +5771,6 @@
         "action": "Review the icsScanner tool for potential use in safely assessing your ICS and OT networks.",
         "risk": "News",
         "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
-      "link": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
-      "source": "Rapid7",
-      "publishedAt": "2026-11-25T13:48:40.000Z",
-      "summary": "Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027, we’re grading last ",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027, we’re grading last",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
-      "link": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
-      "source": "Rapid7",
-      "publishedAt": "2026-11-25T12:19:20.000Z",
-      "summary": "Overview\nOn November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical authentication bypass in the VMware Directory Service",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "VMware"
-      ],
-      "cves": [
-        "CVE-2026-123903"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "critical",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Broadcom has released VMware Security Advisory VMSA-2026-0011 to address multiple vulnerabilities, most notably CVE-2026-123903. This flaw involves a critical authentication bypass within the VMware Directory Service impacting vCenter.",
-        "whyItMatters": "An authentication bypass in a core directory service allows attackers to compromise vCenter environments without valid credentials.",
-        "affected": [
-          "VMware vCenter"
-        ],
-        "action": "Apply the security updates provided in VMSA-2026-0011 immediately.",
-        "risk": "Critical",
-        "relatedCves": [
-          "CVE-2026-123903"
-        ],
         "source": "ai"
       }
     }
