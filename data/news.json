@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-13T08:32:49.547Z",
+  "updatedAt": "2026-12-14T00:50:02.247Z",
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-13T15:26:13.000Z",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Cloudflare has announced it will withdraw its 1.1.1.1 public DNS resolver service from Belgium on January 2, 2027. This decision comes as a direct result of a court order requiring the company to block access to specific copyright-infringing websites.",
+        "whyItMatters": "Users in Belgium will lose access to a major alternative DNS provider, potentially impacting internet performance and privacy.",
+        "affected": [],
+        "action": "Prepare to switch to an alternative public DNS provider before January 2, 2027.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "link": "https://isc.sans.edu/diary/rss/33618",
+      "source": "SANS ISC",
+      "publishedAt": "2026-12-13T15:02:32.000Z",
+      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is ",
+      "categories": [
+        "Vulnerability",
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "ARTEX represents a new class of AI-orchestrated intrusion activity capable of coordinating reconnaissance and exploitation with minimal human intervention. This development highlights the growing role of artificial intelligence in automating complex cyber attack lifecycles.",
+        "whyItMatters": "AI-driven automation lowers the technical barrier and increases the speed of sophisticated cyber attacks against defenders.",
+        "affected": [],
+        "action": "Monitor threat intelligence feeds for emerging AI-orchestrated attack techniques.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+      "link": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+      "source": "Help Net Security",
+      "publishedAt": "2026-12-13T09:00:12.000Z",
+      "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agen",
+      "categories": [
+        "Vulnerability",
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Microsoft rushed out a fix for a newly discovered IIS vulnerability that was actively being exploited in the wild. Meanwhile, HCP Terraform suffered a security breach, highlighting ongoing risks in cloud infrastructure environments.",
+        "whyItMatters": "Active exploitation of web server flaws and cloud infrastructure breaches pose immediate threats to organizational data and system integrity.",
+        "affected": [
+          "Microsoft IIS"
+        ],
+        "action": "Apply the latest Microsoft IIS patches immediately and review HCP Terraform security logs.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -22,6 +104,121 @@
         "whyItMatters": "This campaign represents a targeted nation-state cyber espionage threat utilizing real-world humanitarian disasters to compromise sensitive organizations.",
         "affected": [],
         "action": "Block indicators of compromise associated with the Sliver implant and warn users against clicking disaster-related phishing lures.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6711-1 jcodings - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00634.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "It was discovered that missing validation of multibyte Emacs-Mule\nsequences in Jcodings, a Java library for handling JRuby string\nencodings, could result in denial of service by triggering an infinite\nloop.\n\n\nhttps://sec",
+      "categories": [
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A security vulnerability was discovered in Jcodings, a Java library used for handling JRuby string encodings. The issue stems from missing validation of multibyte Emacs-Mule sequences, which can lead to an infinite loop.",
+        "whyItMatters": "This vulnerability can be exploited to cause a denial of service attack against applications using the affected library.",
+        "affected": [
+          "Jcodings"
+        ],
+        "action": "Update Jcodings to the latest security release.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6710-1 openvpn - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00633.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "Multiple security vulnerabilities were discovered in OpenVPN, which\ncould result in denial of service or authentication bypass.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6710-1",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple security vulnerabilities have been discovered in OpenVPN. These flaws could potentially lead to a denial of service or an authentication bypass.",
+        "whyItMatters": "Unpatched vulnerabilities in OpenVPN can compromise network security by disrupting service availability or allowing unauthorized access.",
+        "affected": [
+          "OpenVPN"
+        ],
+        "action": "Update OpenVPN to the latest security release.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6709-1 gst-plugins-good1.0 - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00632.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "Multiple security vulnerabilities were discovered in plugins for the\nGStreamer media framework and its codecs and demuxers, which may result\nin denial of service or potentially the execution of arbitrary code if\na malfor",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple security vulnerabilities have been discovered in the GStreamer media framework plugins, codecs, and demuxers. These flaws could potentially lead to a denial of service or the execution of arbitrary code when processing malformed media.",
+        "whyItMatters": "Unpatched media parsing vulnerabilities can be exploited by attackers to crash applications or execute arbitrary code on systems processing untrusted files or streams.",
+        "affected": [
+          "gst-plugins-good1.0"
+        ],
+        "action": "Apply the security update provided by your distribution immediately.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6708-1 gst-plugins-base1.0 - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00631.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "Multiple security vulnerabilities were discovered in plugins for the\nGStreamer media framework and its codecs and demuxers, which may result\nin denial of service or potentially the execution of arbitrary code if\na malfor",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple security vulnerabilities have been discovered in the plugins of the GStreamer media framework. These flaws could potentially lead to a denial of service or the execution of arbitrary code.",
+        "whyItMatters": "Exploitation of these vulnerabilities could allow attackers to compromise affected systems or disrupt media processing services via malformed inputs.",
+        "affected": [
+          "gst-plugins-base1.0"
+        ],
+        "action": "Update the gst-plugins-base1.0 package to the latest security version.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
@@ -858,35 +1055,6 @@
         "risk": "Critical",
         "relatedCves": [],
         "source": "ai"
-      }
-    },
-    {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-11T17:30:58.000Z",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
       }
     },
     {
@@ -2121,32 +2289,6 @@
         "affected": [],
         "action": "Review the Fortra blog to understand SystemKiller and implement recommended defenses.",
         "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "AI cyberattacks are getting cheaper, and security spending has to change",
-      "link": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
-      "source": "Help Net Security",
-      "publishedAt": "2026-12-11T06:30:39.000Z",
-      "summary": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on ",
-      "categories": [
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "AI is significantly lowering the cost and increasing the speed of cyberattacks, forcing security teams to adapt their defense strategies. According to Eyal Sela of Gambit Security, organizations must fundamentally change how they allocate their cybersecurity spending to counter these evolving threats.",
-        "whyItMatters": "As attackers leverage AI to launch cheaper and faster campaigns, traditional security spending models are no longer sufficient to protect organizations.",
-        "affected": [],
-        "action": "Reevaluate security spending to address AI-driven threats.",
-        "risk": "News",
         "relatedCves": [],
         "source": "ai"
       }
@@ -4211,122 +4353,6 @@
       }
     },
     {
-      "title": "DSA-6703-1 emacs - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00626.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Two security vulnerabilities were discovered in GNU Emacs, which could\nresult in local command execution in TRAMP or denial of service.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6703-1",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Two security vulnerabilities were discovered in GNU Emacs, which could\nresult in local command execution in TRAMP or denial of service.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6703-1",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "DSA-6702-1 tryton-server - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Multiple security vulnerabilities were discovered in the server of the\nTryton application platform, which could result in bypass of access\nrestrictions, denial of service, information disclosure or cross-site\nscripting.\n",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple security vulnerabilities were discovered in the server of the\nTryton application platform, which could result in bypass of access\nrestrictions, denial of service, information disclosure or cross-site\nscripting.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "DSA-6701-1 samba - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00624.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Several vulnerabilities have been discovered in Samba, a SMB/CIFS file,\nprint, and login server for Unix, which might result in denial of\nservice, domain takeover, information disclosure or privilege\nescalation.\n\nDetails",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Several vulnerabilities have been discovered in Samba, a SMB/CIFS file,\nprint, and login server for Unix, which might result in denial of\nservice, domain takeover, information disclosure or privilege\nescalation.\n\nDetails",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "DSA-6700-1 containerd - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00623.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Multiple vulnerabilities were discovered in containerd, a container runtime,\nwhich could result in security restriction bypass, denial of service, or\npropagation of untrusted image metadata.\n\n\nhttps://security-tracker.de",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple vulnerabilities were discovered in containerd, a container runtime,\nwhich could result in security restriction bypass, denial of service, or\npropagation of untrusted image metadata.\n\n\nhttps://security-tracker.de",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
       "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "source": "Unit 42",
@@ -4471,34 +4497,6 @@
         "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
         "affected": [
           "Cisco"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "link": "https://isc.sans.edu/diary/rss/33592",
-      "source": "SANS ISC",
-      "publishedAt": "2026-12-09T18:20:17.000Z",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
         ],
         "action": "Review advisory for affected versions and patch on your normal cycle.",
         "risk": "Medium",
