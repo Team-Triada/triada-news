@@ -1,6 +1,467 @@
 {
-  "updatedAt": "2026-12-18T02:16:20.281Z",
+  "updatedAt": "2026-12-18T08:14:32.332Z",
   "items": [
+    {
+      "title": "A new Rekoobe variant seen in the wild",
+      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-18T08:00:20.000Z",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "categories": [
+        "Malware",
+        "Open Source"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky GERT has discovered a new variant of the Rekoobe backdoor that specifically targets Linux systems. This malware is based on the open-source Tiny SHell, utilizes XOR and AES encryption, and modifies the SELinux context to evade detection.",
+        "whyItMatters": "It introduces a stealthier threat to Linux environments by leveraging encryption and SELinux manipulation to maintain unauthorized access.",
+        "affected": [],
+        "action": "Monitor Linux systems for suspicious SELinux modifications and unknown Tiny SHell derivations.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
+      "source": "JPCERT/CC",
+      "publishedAt": "2026-12-18T06:31:00.000Z",
+      "summary": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-143945"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A memory corruption vulnerability has been identified in the JSON.parse() implementation of the V8 engine included with Node.js. This security issue is tracked under CVE-2026-143945.",
+        "whyItMatters": "Exploitation of this memory corruption flaw could potentially lead to severe security impacts such as application crashes or arbitrary code execution.",
+        "affected": [
+          "Node.js (V8 engine)"
+        ],
+        "action": "Update Node.js to the latest patched version.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-143945"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "The scam invoice that got almost everything right",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+      "source": "Help Net Security",
+      "publishedAt": "2026-12-18T06:30:04.000Z",
+      "summary": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake ",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A cybersecurity expert discusses a sophisticated scam invoice targeting the family office of an ultra-high-net-worth individual. The attack demonstrated a high level of accuracy and deception, highlighting evolving social engineering tactics.",
+        "whyItMatters": "It demonstrates how attackers are creating increasingly convincing and targeted financial scams against high-net-worth individuals and organizations.",
+        "affected": [],
+        "action": "Verify all invoice payment details through out-of-band communication channels.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "source": "The Register",
+      "publishedAt": "2026-12-18T06:11:16.000Z",
+      "summary": "One’s a VM escape made possibly by a virtual SVGA device",
+      "categories": [
+        "News"
+      ],
+      "tags": [
+        "VMware"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Three critical vulnerabilities have been discovered in VMware that allow attackers to execute code on the host machine. One of these flaws is a virtual machine escape vulnerability made possible by a virtual SVGA device.",
+        "whyItMatters": "These critical flaws could allow attackers to break out of virtual machines and compromise the underlying host system.",
+        "affected": [
+          "VMware"
+        ],
+        "action": "Apply available security patches from VMware immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-18T06:04:58.000Z",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "An attacker used a stolen developer token obtained via a fake job interview to push malicious code to a 1Password production service. This breach allowed the unauthorized download of certain customer account records before the service was rolled back.",
+        "whyItMatters": "This incident highlights how sophisticated social engineering tactics like fake job interviews can successfully compromise developer credentials and lead to sensitive data theft.",
+        "affected": [
+          "1Password production services"
+        ],
+        "action": "Review and revoke compromised developer tokens and monitor accounts for unauthorized activity.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-18T06:00:54.000Z",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalati",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Acronis has confirmed that hackers are exploiting two additional high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel and WHM. These vulnerabilities are currently being leveraged in limited and targeted attacks against vulnerable systems.",
+        "whyItMatters": "Unpatched privilege escalation flaws in backup plugins allow attackers to gain unauthorized administrative control over web hosting servers.",
+        "affected": [
+          "Acronis Backup plugin for cPanel & WHM"
+        ],
+        "action": "Update the Acronis Backup plugin for cPanel and WHM to the latest patched version immediately.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Three controls to consider for third-party vendor risk",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+      "source": "Help Net Security",
+      "publishedAt": "2026-12-18T06:00:16.000Z",
+      "summary": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "This video feature explores the topic of third-party vendor risk through the analysis of three distinct security incidents. Expert Phil Greenwood discusses the limitations of traditional vendor questionnaires in assessing ongoing security postures.",
+        "whyItMatters": "It matters because relying solely on static vendor questionnaires leaves organizations vulnerable to unseen supply chain security risks.",
+        "affected": [],
+        "action": "Implement continuous monitoring for third-party vendors.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Old OT vulnerabilities can stay dangerous for years",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+      "source": "Help Net Security",
+      "publishedAt": "2026-12-18T05:30:07.000Z",
+      "summary": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data a",
+      "categories": [
+        "Vulnerability",
+        "Government"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Industrial companies are struggling to patch operational technology equipment that runs critical infrastructure like factories and utilities. Analysis of three years of U.S. government data shows that older OT vulnerabilities remain dangerous for extended periods.",
+        "whyItMatters": "Unpatched operational technology vulnerabilities leave critical infrastructure and industrial facilities exposed to persistent and long-term cyber threats.",
+        "affected": [],
+        "action": "Audit and patch vulnerable operational technology assets immediately.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-18T05:21:43.000Z",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (",
+      "categories": [
+        "Vulnerability",
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "critical",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "ServiceNow has released updates to address three security flaws in the ServiceNow AI Platform. This includes a critical vulnerability tracked as CVE-2026-138442 that allows unauthenticated attackers to execute arbitrary code.",
+        "whyItMatters": "This vulnerability enables remote, unauthenticated attackers to achieve arbitrary code execution, putting affected ServiceNow instances at high risk of total compromise.",
+        "affected": [
+          "ServiceNow AI Platform"
+        ],
+        "action": "Apply the latest security updates provided by ServiceNow immediately.",
+        "risk": "Critical",
+        "relatedCves": [
+          "CVE-2026-138442"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-18T05:21:26.000Z",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances. The flaw is currently believed to have witnessed exploitation attempts in the wild.",
+        "whyItMatters": "Active exploitation of a critical appliance vulnerability poses an immediate threat to organizational perimeter security and remote access infrastructure.",
+        "affected": [
+          "SonicWall SMA 1000 Series appliances"
+        ],
+        "action": "Apply the latest security fixes provided by SonicWall immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-18T05:18:19.000Z",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbit",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "VMware"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Broadcom has released security updates addressing 13 vulnerabilities across multiple VMware products, including four critical flaws. These critical issues could potentially be exploited to achieve virtual machine escapes and arbitrary code execution on host systems.",
+        "whyItMatters": "Unpatched critical flaws in virtualization software can allow attackers to break out of virtual machines and compromise the underlying physical host.",
+        "affected": [
+          "VMware ESX",
+          "vCenter",
+          "Workstation",
+          "Fusion",
+          "Remote Console"
+        ],
+        "action": "Apply the latest security updates provided by Broadcom immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+      "source": "Help Net Security",
+      "publishedAt": "2026-12-18T05:00:58.000Z",
+      "summary": "Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief w",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Many companies using zero trust network access (ZTNA) continue to rely on a single initial authentication check rather than continuous verification. This leaves systems vulnerable if an attacker manages to steal a valid user session.",
+        "whyItMatters": "It matters because session hijacking allows attackers to bypass initial identity checks and freely access sensitive corporate networks.",
+        "affected": [],
+        "action": "Implement continuous authentication and session monitoring for all ZTNA deployments.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 18th, 2026 (Fri, Dec 18th)",
+      "link": "https://isc.sans.edu/diary/rss/33640",
+      "source": "SANS ISC",
+      "publishedAt": "2026-12-18T03:05:10.000Z",
+      "summary": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "This is the SANS Internet Storm Center Stormcast podcast episode for Friday, December 18th, 2026. The brief daily update provides current cybersecurity news and threat intelligence analysis.",
+        "whyItMatters": "Staying informed on daily threat intelligence briefings helps security professionals track emerging vulnerabilities and attack trends.",
+        "affected": [],
+        "action": "Listen to the podcast episode for the latest threat updates.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9886-1: curl vulnerabilities",
+      "link": "https://ubuntu.com/security/notices/USN-9886-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-18T02:25:54.000Z",
+      "summary": "Joshua Rogers discovered that curl could send a password from a .netrc file\nfor the wrong account when a URL specified a username without a password. A\nremote attacker could possibly use this issue to obtain another user",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Joshua Rogers discovered a vulnerability in curl where a password from a .netrc file could be sent to the wrong account if a URL specifies a username without a password. A remote attacker could potentially exploit this issue to obtain unauthorized access to another user's account.",
+        "whyItMatters": "This vulnerability could lead to credential exposure and unauthorized access across user accounts.",
+        "affected": [
+          "curl"
+        ],
+        "action": "Update curl to the latest patched version.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9885-1: Samba vulnerabilities",
+      "link": "https://ubuntu.com/security/notices/USN-9885-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-18T02:19:33.000Z",
+      "summary": "Stefan Metzmacher discovered that Samba incorrectly handled SMB1 client\nconnections. A remote attacker could possibly use this issue to downgrade\nconnections to plaintext authentication. This issue only affected Ubuntu\n1",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A vulnerability in Samba involving SMB1 client connections could allow a remote attacker to downgrade connections to plaintext authentication. The issue specifically impacts Ubuntu systems running the affected Samba package.",
+        "whyItMatters": "Attackers can exploit this flaw to force insecure plaintext authentication, exposing sensitive credentials on the network.",
+        "affected": [
+          "Ubuntu (Samba SMB1 client)"
+        ],
+        "action": "Update Samba to the latest patched version provided by Ubuntu.",
+        "risk": "Medium",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9884-1: Perl vulnerabilities",
+      "link": "https://ubuntu.com/security/notices/USN-9884-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-18T01:14:32.000Z",
+      "summary": "It was discovered that Perl's Storable module did not validate the length\nof a class name when reading serialized data. An attacker could possibly\nuse this issue to crash an application that read specially crafted data,\n",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Perl's Storable module fails to validate the length of a class name when reading serialized data. This flaw could allow an attacker to crash applications processing specially crafted data.",
+        "whyItMatters": "Applications relying on Perl's Storable module to process untrusted serialized data are vulnerable to denial of service attacks.",
+        "affected": [
+          "Perl Storable module"
+        ],
+        "action": "Update Perl and the Storable module to the latest patched version.",
+        "risk": "Medium",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
     {
       "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
       "link": "https://isc.sans.edu/diary/rss/33636",
@@ -76,6 +537,67 @@
         "affected": [],
         "action": "Review cloud and AI security strategies.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "JSON.parse to RCE: Exploiting Node.js 26 Across Next.js, Express, NestJS",
+      "link": "https://www.hacktron.ai/blog/node-json-parse-to-rce",
+      "source": "Hacktron AI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Upgrade Node.js 26 to 26.15.1 or later. We reproduced remote code execution in Express, NestJS, Next.js and Apollo Server, and confirmed it behind a reverse proxy.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A critical vulnerability allows remote code execution in applications running on Node.js 26 through improper handling of JSON.parse. Researchers successfully exploited this flaw across popular frameworks including Express, NestJS, Next.js, and Apollo Server.",
+        "whyItMatters": "Attackers can achieve complete system compromise via remote code execution in widely used web frameworks and backend services.",
+        "affected": [
+          "Node.js 26",
+          "Express",
+          "NestJS",
+          "Next.js",
+          "Apollo Server"
+        ],
+        "action": "Upgrade Node.js 26 to version 26.15.1 or later immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9883-1: OpenEXR vulnerability",
+      "link": "https://ubuntu.com/security/notices/USN-9883-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-17T23:57:56.000Z",
+      "summary": "It was discovered that OpenEXR had an integer overflow when converting\nmulti-part image files. An attacker could possibly use this issue to\ncause OpenEXR to crash, resulting in a denial of service.",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "An integer overflow vulnerability was discovered in OpenEXR when processing multi-part image files. This flaw could be exploited by an attacker to trigger a crash and cause a denial of service.",
+        "whyItMatters": "This vulnerability threatens application stability by allowing remote attackers to crash systems processing malicious OpenEXR image files.",
+        "affected": [
+          "OpenEXR"
+        ],
+        "action": "Update OpenEXR to the latest patched version provided by your distributor.",
+        "risk": "Medium",
         "relatedCves": [],
         "source": "ai"
       }
@@ -663,34 +1185,6 @@
         "affected": [],
         "action": "Monitor personal accounts and watch for communications from the Alberta government regarding identity protection services.",
         "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Oracle squashes critical database bug that's been lurking since 2002",
-      "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-      "source": "The Register",
-      "publishedAt": "2026-12-17T17:35:00.000Z",
-      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [
-        "Oracle"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Oracle has patched a critical vulnerability known as Oracle24Shell that has existed since 2002. NHS England has warned that active exploitation of this flaw, which allows unauthenticated remote code execution, is likely.",
-        "whyItMatters": "This flaw allows unauthenticated attackers to execute arbitrary code on vulnerable database systems, posing a severe risk to organizations worldwide.",
-        "affected": [],
-        "action": "Apply the latest security patches from Oracle immediately.",
-        "risk": "Critical",
         "relatedCves": [],
         "source": "ai"
       }
@@ -1395,34 +1889,6 @@
       }
     },
     {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-17T14:49:19.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence ",
-      "categories": [
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Redis Development Systems Hacked, Customer Data Exposed",
       "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
       "source": "SecurityWeek",
@@ -1653,34 +2119,6 @@
       }
     },
     {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-17T14:24:20.000Z",
-      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human",
-      "categories": [
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
       "link": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
       "source": "Help Net Security",
@@ -1827,36 +2265,6 @@
       }
     },
     {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-17T13:51:19.000Z",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [
-        "Android"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Android"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Holiday shopping? Don’t let scammers spoil the fun",
       "link": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
       "source": "Malwarebytes Labs",
@@ -1941,34 +2349,6 @@
       }
     },
     {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-17T12:57:41.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, di",
-      "categories": [
-        "Malware"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, di",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Monitor for indicators of compromise.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Warning: Scammers plan a wave of fake bank calls this Christmas",
       "link": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
       "source": "Malwarebytes Labs",
@@ -1986,34 +2366,6 @@
       "readTimeMin": 1,
       "aiSummary": {
         "summary": "Even if caller ID shows your bank’s name and real phone number, it could be a scam. Experts are warning of a wave of fake bank calls this Christmas.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-17T12:40:00.000Z",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl",
-      "categories": [
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl",
         "whyItMatters": "Background context; no immediate action expected.",
         "affected": [
           "Not specified"
@@ -2669,117 +3021,6 @@
       }
     },
     {
-      "title": "Google opens its new zero-day hunting AI to vetted defenders only",
-      "link": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
-      "source": "Help Net Security",
-      "publishedAt": "2026-12-17T09:12:42.000Z",
-      "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote ",
-      "categories": [
-        "Zero Day",
-        "AI Security",
-        "Research"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Google has introduced Gemini Titanium, a new cyber defense model designed for zero-day hunting available exclusively to vetted partners. During an initial 48-hour testing period, participating researchers successfully reported over 100 zero-day vulnerabilities.",
-        "whyItMatters": "This initiative demonstrates the potential of AI-driven tools in rapidly identifying critical software vulnerabilities, which could significantly alter the balance between offensive and defensive cybersecurity.",
-        "affected": [],
-        "action": "Monitor updates regarding the availability and adoption of Gemini Titanium for defensive operations.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
-      "link": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
-      "source": "Help Net Security",
-      "publishedAt": "2026-12-17T08:46:46.000Z",
-      "summary": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threat",
-      "categories": [
-        "Malware"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "This article is a product showcase highlighting how the ANY.RUN platform helps Security Operations Centers (SOCs) handle increased malware and phishing workloads without expanding resources. It focuses on improving threat triage and response efficiency for security analysts.",
-        "whyItMatters": "It promotes a commercial cybersecurity tool aimed at optimizing SOC efficiency amid growing threat volumes.",
-        "affected": [],
-        "action": "Evaluate the ANY.RUN platform for SOC workflow optimization.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Harness automates container image hardening to accelerate zero-day remediation",
-      "link": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
-      "source": "Help Net Security",
-      "publishedAt": "2026-12-17T08:43:03.000Z",
-      "summary": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation resul",
-      "categories": [
-        "Zero Day",
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation resul",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
-      "link": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
-      "source": "Help Net Security",
-      "publishedAt": "2026-12-17T08:40:38.000Z",
-      "summary": "Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company’s efforts to redefine how cybersecurity companies build vis",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "high",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company’s efforts to redefine how cybersecurity companies build vis",
-        "whyItMatters": "Significant risk to affected systems; prioritize review.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review and assess impact on your environment.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
       "link": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
       "source": "Infosecurity Magazine",
@@ -2947,122 +3188,6 @@
         "affected": [],
         "action": "Listen to the podcast episode for the latest threat updates.",
         "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "USN-9878-1: GStreamer vulnerability",
-      "link": "https://ubuntu.com/security/notices/USN-9878-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-17T02:34:09.000Z",
-      "summary": "It was discovered that GStreamer did not limit recursion when parsing\ndeeply nested media capability strings. A remote attacker could\npossibly use this issue to cause an application to crash if it\nprocessed specially cra",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "It was discovered that GStreamer did not limit recursion when parsing\ndeeply nested media capability strings. A remote attacker could\npossibly use this issue to cause an application to crash if it\nprocessed specially cra",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "USN-9877-1: kdcproxy vulnerabilities",
-      "link": "https://ubuntu.com/security/notices/USN-9877-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-17T01:46:48.000Z",
-      "summary": "It was discovered that kdcproxy looked up DNS SRV records to find the KDC\nservers of any requested realm, including realms that were not declared\nin its configuration. A remote attacker could possibly use this issue to\np",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A vulnerability was discovered in kdcproxy where it performs DNS SRV record lookups for KDC servers in undeclared realms. This flaw could potentially be exploited by a remote attacker.",
-        "whyItMatters": "It could allow attackers to manipulate or exploit network traffic routing through unauthorized Kerberos realms.",
-        "affected": [
-          "kdcproxy"
-        ],
-        "action": "Apply the latest security updates provided by your distribution.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "USN-9876-1: Keystone Middleware vulnerabilities",
-      "link": "https://ubuntu.com/security/notices/USN-9876-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-17T01:37:33.000Z",
-      "summary": "Nassim Abbaoui discovered that Keystone Middleware did not check that a\nservice token supplied in the X-Service-Token header was valid before\nskipping application credential access rules and token bind checks. An\nattacke",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A vulnerability in Keystone Middleware allows attackers to bypass application credential access rules and token bind checks. This occurs because the service token provided in the X-Service-Token header is not validated.",
-        "whyItMatters": "This flaw allows unauthorized users to bypass critical security controls, potentially granting them unauthorized access to sensitive application resources.",
-        "affected": [
-          "Keystone Middleware"
-        ],
-        "action": "Update Keystone Middleware to the latest patched version.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "USN-9875-1: GNU Chess vulnerabilities",
-      "link": "https://ubuntu.com/security/notices/USN-9875-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-17T01:02:16.000Z",
-      "summary": "It was discovered that GNU Chess did not properly check the length of\nmoves it received as input. An attacker could possibly use this issue to\ncause GNU Chess to crash, resulting in a denial of service, or possibly\nexecu",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "GNU Chess contains vulnerabilities related to improper input length checking for moves. This flaw can be exploited by an attacker to trigger a denial of service by crashing the application.",
-        "whyItMatters": "This vulnerability matters because it allows untrusted input to compromise the stability and availability of the GNU Chess service.",
-        "affected": [
-          "GNU Chess"
-        ],
-        "action": "Update GNU Chess to the latest patched version provided by your vendor.",
-        "risk": "Medium",
         "relatedCves": [],
         "source": "ai"
       }
@@ -4590,34 +4715,6 @@
       }
     },
     {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 (Tue, Dec 15th)",
-      "link": "https://isc.sans.edu/diary/rss/33624",
-      "source": "SANS ISC",
-      "publishedAt": "2026-12-15T02:00:03.000Z",
-      "summary": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "DSA-6715-1 wpa - security update",
       "link": "https://lists.debian.org/debian-security-announce/2026/msg00638.html",
       "source": "Debian Security",
@@ -5699,100 +5796,6 @@
         ],
         "action": "Review advisory for affected versions and patch on your normal cycle.",
         "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
-      "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "source": "JPCERT/CC",
-      "publishedAt": "2026-12-10T06:56:00.000Z",
-      "summary": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "kev": true,
-      "poc": false,
-      "severity": "critical",
-      "breaking": true,
-      "readTimeMin": 2,
-      "aiSummary": {
-        "summary": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
-        "whyItMatters": "Actively exploited or high-impact; treat as urgent.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Patch immediately.",
-        "risk": "Critical",
-        "relatedCves": [
-          "CVE-2026-142748"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
-      "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
-      "source": "JPCERT/CC",
-      "publishedAt": "2026-12-10T06:50:00.000Z",
-      "summary": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [
-        "CVE-2026-125615"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 2,
-      "aiSummary": {
-        "summary": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [
-          "CVE-2026-125615"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign",
-      "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-      "source": "CrowdStrike",
-      "publishedAt": "2026-12-10T06:00:00.000Z",
-      "summary": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign ",
-      "categories": [
-        "Threat Intel"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
       }
