@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T15:53:33.621Z",
+  "updatedAt": "2026-12-19T19:48:46.038Z",
   "items": [
     {
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "publishedAt": "2026-12-19T15:26:32.000Z",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
@@ -21,13 +21,13 @@
       "breaking": false,
       "readTimeMin": 1,
       "aiSummary": {
-        "summary": "Threat actors are exploiting GitHub bug reports for OpenAI Codex and Anthropic's Claude Code by posting tailored fake fixes in the comments. These malicious responses trick users into executing a PowerShell command that downloads and installs malware.",
-        "whyItMatters": "This supply chain attack targets developers by poisoning trusted bug reporting channels with convincing social engineering tactics.",
+        "summary": "Threat actors are targeting GitHub bug reports for OpenAI Codex and Anthropic's Claude Code by posting tailored fake fixes in the comments. These malicious comments trick users into executing a PowerShell command that installs malware on their systems.",
+        "whyItMatters": "This supply-chain and social engineering attack compromises developer environments and systems by weaponizing trusted platforms like GitHub issue trackers.",
         "affected": [
           "OpenAI Codex",
           "Anthropic Claude Code"
         ],
-        "action": "Do not execute untrusted PowerShell commands or fixes provided in public GitHub issue comments.",
+        "action": "Do not execute unverified PowerShell commands or scripts found in GitHub issue comments.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
