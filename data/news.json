@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:57:35.155Z",
+  "updatedAt": "2026-12-24T02:34:52.475Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -22,6 +22,32 @@
         "whyItMatters": "It offers educational value for cybersecurity professionals looking to enhance their threat mitigation strategies.",
         "affected": [],
         "action": "Register for the virtual event if interested in attack surface management.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "source": "Unit 42",
+      "publishedAt": "2026-12-23T23:00:36.000Z",
+      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. \nThe post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Palo Alto Networks Unit 42 has published a retrospective article highlighting its five most popular Insights blogs from the past year. The post also outlines strategic recommendations for security teams to help them plan their defenses for the upcoming year.",
+        "whyItMatters": "It provides security professionals with a retrospective review of key threat trends and strategic guidance for planning future defense postures.",
+        "affected": [],
+        "action": "Review the Unit 42 Insights blog post to align your security planning with recommended strategies.",
         "risk": "News",
         "relatedCves": [],
         "source": "ai"
@@ -51,6 +77,35 @@
         ],
         "action": "Review organizational cybersecurity compliance with state and federal regulations.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9923-1: GNU C Library vulnerabilities",
+      "link": "https://ubuntu.com/security/notices/USN-9923-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-23T21:12:00.000Z",
+      "summary": "It was discovered that the GNU C Library catopen function incorrectly\nhandled the LANG environment variable. An attacker could possibly use\nthis issue to make an affected program load a specially crafted message\ncatalog ",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A vulnerability in the GNU C Library catopen function incorrectly handles the LANG environment variable. This flaw could allow an attacker to trick an affected program into loading a maliciously crafted message catalog.",
+        "whyItMatters": "It matters because a compromised message catalog could lead to arbitrary code execution or unexpected program behavior in applications utilizing the GNU C Library.",
+        "affected": [
+          "GNU C Library"
+        ],
+        "action": "Update the GNU C Library to the latest patched version.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -157,6 +212,35 @@
         "whyItMatters": "This incident exposes sensitive resident data and highlights the escalating threat of ransomware attacks against critical municipal infrastructure.",
         "affected": [],
         "action": "Enhance municipal cybersecurity defenses and monitor systems for unauthorized access.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9916-1: libheif regression",
+      "link": "https://ubuntu.com/security/notices/USN-9916-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-23T19:57:09.000Z",
+      "summary": "USN-7952-1 fixed vulnerabilities in libheif. That fix was incomplete due\nto overlay copies that were not bounded to both image planes, resulting in\nout-of-bounds reads and writes. This update fixes the problem.\n\nWe apolo",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "An incomplete security fix in libheif has resulted in a regression involving unbounded overlay copies across image planes. This flaw leads to out-of-bounds read and write vulnerabilities, which have now been addressed in the latest update.",
+        "whyItMatters": "Unpatched out-of-bounds read and write vulnerabilities in image parsing libraries can potentially lead to application crashes or arbitrary code execution.",
+        "affected": [
+          "libheif"
+        ],
+        "action": "Update libheif to the latest patched version.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
@@ -474,39 +558,6 @@
       }
     },
     {
-      "title": "USN-9917-1: Linux kernel vulnerabilities",
-      "link": "https://ubuntu.com/security/notices/USN-9917-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-23T18:06:17.000Z",
-      "summary": "Several security issues were discovered in the Linux kernel.\nAn attacker could possibly use these to compromise the system.\nThis update corrects flaws in the following subsystems:\n  - ARM64 architecture;\n  - Network driv",
-      "categories": [
-        "Vulnerability",
-        "Incident Response",
-        "Open Source",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Linux"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Several security issues were discovered in the Linux kernel that could allow an attacker to compromise the system. This update corrects flaws in the ARM64 architecture and network driver subsystems.",
-        "whyItMatters": "Unpatched kernel vulnerabilities can allow local or remote attackers to fully compromise the affected operating system.",
-        "affected": [
-          "Linux kernel (ARM64 and network drivers)"
-        ],
-        "action": "Update the Linux kernel to the latest version provided by your distributor.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "source": "BleepingComputer",
@@ -643,42 +694,10 @@
         "affected": [
           "Not specified"
         ],
-        "risk": "News",
         "action": "No action required; informational.",
+        "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
-      }
-    },
-    {
-      "title": "USN-9912-1: Linux kernel (Xilinx ZynqMP) vulnerabilities",
-      "link": "https://ubuntu.com/security/notices/USN-9912-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-23T16:11:09.000Z",
-      "summary": "Duoming Zhou discovered race conditions in the AX.25 amateur radio protocol\nimplementation in the Linux kernel, leading to use-after-free\nvulnerabilities. A local attacker could possibly use this to cause a denial\nof ser",
-      "categories": [
-        "Vulnerability",
-        "Open Source",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Linux"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Race conditions were discovered in the AX.25 amateur radio protocol implementation within the Linux kernel for Xilinx ZynqMP. These vulnerabilities can lead to use-after-free conditions and potentially allow a local attacker to cause a denial of service.",
-        "whyItMatters": "Unpatched race conditions in the Linux kernel can be exploited by local attackers to compromise system stability and availability.",
-        "affected": [
-          "Linux kernel Xilinx ZynqMP"
-        ],
-        "action": "Update the Linux kernel to the latest patched version.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
       }
     },
     {
@@ -703,10 +722,78 @@
         "affected": [
           "Not specified"
         ],
-        "risk": "News",
         "action": "No action required; informational.",
+        "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 se",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "kev": true,
+      "poc": false,
+      "severity": "critical",
+      "breaking": true,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Microsoft has released an updated metadata offering to correct an issue that prevented December 2026 security updates from reaching Hyper-V systems. This update addresses CVE-2026-142748, a remote code execution vulnerability affecting the .NET Framework.",
+        "whyItMatters": "Unpatched systems remain vulnerable to remote code execution if the security updates cannot be successfully installed.",
+        "affected": [
+          ".NET Framework"
+        ],
+        "action": "Ensure the December 2026 security updates are successfully installed on all affected Hyper-V systems.",
+        "risk": "Critical",
+        "relatedCves": [
+          "CVE-2026-142748"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+      "source": "Microsoft MSRC",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "summary": "Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. \n\nAn attacker who can intercept a vi",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [
+        "Windows"
+      ],
+      "cves": [
+        "CVE-2026-126983"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Microsoft has acknowledged a nonce reuse weakness identified as CVE-2026-126983 affecting SMB 3.1.1 implementations, including Windows. The vulnerability could potentially be exploited by an attacker capable of intercepting traffic.",
+        "whyItMatters": "This cryptographic weakness in SMB signing could allow attackers to compromise the confidentiality and integrity of network communications.",
+        "affected": [
+          "Windows SMB 3.1.1"
+        ],
+        "action": "Apply the latest security updates provided by Microsoft.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-126983"
+        ],
+        "source": "ai"
       }
     },
     {
@@ -1177,8 +1264,8 @@
         "affected": [
           "Not specified"
         ],
-        "risk": "Critical",
         "action": "Patch immediately.",
+        "risk": "Critical",
         "relatedCves": [
           "CVE-2026-125615"
         ],
@@ -1775,6 +1862,35 @@
       }
     },
     {
+      "title": "DSA-6731-1 spip - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00655.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Several vulnerabilities were discovered in SPIP, a website engine for\npublishing, which could result in cross-site scripting, server-side\nrequest forgery, cross-site request forgery, cache poisoning,\ndeserialization of u",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Several vulnerabilities have been discovered in the SPIP website publishing engine. These security flaws could potentially lead to cross-site scripting, server-side request forgery, and other attacks.",
+        "whyItMatters": "Exploitation of these vulnerabilities could allow attackers to compromise affected websites and execute unauthorized actions.",
+        "affected": [
+          "SPIP"
+        ],
+        "action": "Apply the latest security update provided by the vendor.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "DSA-6727-2 sudo - regression update",
       "link": "https://lists.debian.org/debian-security-announce/2026/msg00654.html",
       "source": "Debian Security",
@@ -1799,8 +1915,8 @@
         "affected": [
           "GitHub"
         ],
-        "risk": "Medium",
         "action": "Review advisory for affected versions and patch on your normal cycle.",
+        "risk": "Medium",
         "relatedCves": [],
         "source": "heuristic"
       }
@@ -2727,76 +2843,6 @@
       }
     },
     {
-      "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-22T08:28:39.000Z",
-      "summary": "Information published.",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Chrome"
-      ],
-      "cves": [
-        "CVE-2026-141774"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 2,
-      "aiSummary": {
-        "summary": "Information published.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Chrome"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [
-          "CVE-2026-141774"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-      "source": "Microsoft MSRC",
-      "publishedAt": "2026-12-22T08:28:25.000Z",
-      "summary": "Information published.",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Chrome"
-      ],
-      "cves": [
-        "CVE-2026-141760"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 2,
-      "aiSummary": {
-        "summary": "Information published.",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Chrome"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [
-          "CVE-2026-141760"
-        ],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
       "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
       "source": "Microsoft MSRC",
@@ -2979,13 +3025,13 @@
       "breaking": false,
       "readTimeMin": 1,
       "aiSummary": {
-        "summary": "Getting a model to follow malicious instructions is only half the story. Bishop Fox explains how prompt injection chains into stored XSS and other downstream effects, and how least privilege, retrieved content handling, ",
+        "summary": "Getting a model to follow malicious instructions is only half the story. Bishop Fox explains how prompt injection chains into stored XSS and other downstream effects, and how least privilege, retrieved content handling,",
         "whyItMatters": "Background context; no immediate action expected.",
         "affected": [
           "Not specified"
         ],
-        "risk": "News",
         "action": "No action required; informational.",
+        "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
       }
@@ -3966,35 +4012,6 @@
       "readTimeMin": 1,
       "aiSummary": {
         "summary": "Multiple security issues have been discovered in FastNetMon, a fast\nDDoS analyser: Malformed Netflow/sFlow traffic could result in denial\nof service.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6725-1",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "DSA-6724-1 symfony - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00647.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "Multiple vulnerabilities have been found in the Symfony PHP framework\nwhich could lead to informatiion disclosure, cache poisoning, HTTP\nrequest smuggling, session fixation, spoofing, denial of service, a\nbypass of acces",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple vulnerabilities have been found in the Symfony PHP framework\nwhich could lead to informatiion disclosure, cache poisoning, HTTP\nrequest smuggling, session fixation, spoofing, denial of service, a\nbypass of acces",
         "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
         "affected": [
           "Not specified"
@@ -5783,36 +5800,6 @@
           "CVE-2026-151630"
         ],
         "source": "ai"
-      }
-    },
-    {
-      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:13.000Z",
-      "summary": "Bulletin ID: 2026-218-AWS\n Publication Date: 12/15/2026 11:30 AM PST\n \nDescription:\n \nWe are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recom",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Bulletin ID: 2026-218-AWS\n Publication Date: 12/15/2026 11:30 AM PST\n \nDescription:\n \nWe are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recom",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "AWS"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
       }
     }
   ]
