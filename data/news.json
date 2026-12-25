@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:32:20.879Z",
+  "updatedAt": "2026-12-25T10:23:07.753Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -23,6 +23,123 @@
         "affected": [],
         "action": "Register for the virtual event if interested in attack surface management.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "link": "https://isc.sans.edu/diary/rss/33654",
+      "source": "SANS ISC",
+      "publishedAt": "2026-12-25T10:15:10.000Z",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "Wireshark has introduced a new feature focused on distribution statistics. This addition aims to enhance the analytical capabilities of the network protocol analyzer.",
+        "whyItMatters": "It introduces new functionality to a widely used network analysis tool, which users should be aware of for traffic analysis.",
+        "affected": [
+          "Wireshark"
+        ],
+        "action": "Review the documentation for the new distribution statistics feature.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T06:53:34.000Z",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\n",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A certificate flaw in iOS allows nearby attackers to pose as a device owner via AirDrop and automatically open malicious PDF files without user interaction. This vulnerability bypasses restrictions even when iPhones are configured to receive files solely from known contacts.",
+        "whyItMatters": "This flaw compromises core user privacy and device control by enabling remote, zero-click code execution or file access within proximity.",
+        "affected": [
+          "iOS"
+        ],
+        "action": "Update your iOS device to the latest security patch provided by Apple.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T06:09:38.000Z",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi",
+      "categories": [
+        "News"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A compromised bot account belonging to Eclipse Adoptium temporarily altered the marketplace download link for a Linux build of Eclipse Temurin 17 to an external host. The unauthorized modification lasted for just over four minutes before being addressed.",
+        "whyItMatters": "Compromised distribution channels for widely used developer tools like Java can be abused by threat actors to deliver malicious software to downstream systems.",
+        "affected": [
+          "Eclipse Temurin 17 Linux build"
+        ],
+        "action": "Verify the integrity of recent Eclipse Temurin 17 Linux downloads.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T05:46:28.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in D",
+      "categories": [
+        "Malware"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Cybersecurity researchers have discovered a backdoor hidden in the anacron package distributed with Ubuntu and Debian Linux distributions. The malicious modification allows attackers to execute a preselected payload with root privileges.",
+        "whyItMatters": "This backdoor compromises the root privileges of affected Linux systems, allowing complete system takeover.",
+        "affected": [
+          "Debian anacron",
+          "Ubuntu anacron"
+        ],
+        "action": "Update the anacron package immediately to the patched version.",
+        "risk": "Critical",
         "relatedCves": [],
         "source": "ai"
       }
@@ -929,65 +1046,6 @@
       }
     },
     {
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-24T08:00:08.000Z",
-      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [
-        "Windows",
-        "Linux"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Kaspersky discusses the development challenges and solutions behind the logic used in Kaspersky Vulnerability Management to detect Windows and Linux operating system vulnerabilities. The article provides an engineering perspective on overcoming specific hurdles in vulnerability detection.",
-        "whyItMatters": "Understanding how security vendors build vulnerability detection logic helps security professionals evaluate the reliability and effectiveness of their scanning tools.",
-        "affected": [],
-        "action": "Read the article to understand Kaspersky VM vulnerability detection engineering.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T06:32:03.000Z",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a se",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [
-        "Windows"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a se",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Windows"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
       "source": "SecurityWeek",
@@ -1042,36 +1100,6 @@
         ],
         "action": "Update mobile security software and exercise caution when downloading applications.",
         "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T05:48:28.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
-      "categories": [
-        "Vulnerability",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "CISA has added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities catalog. Hackers are actively exploiting two Quantum CatDV zero-day flaws to create administrative accounts and write files.",
-        "whyItMatters": "Active exploitation of zero-day vulnerabilities in enterprise media asset management software allows attackers to gain unauthorized administrative access and write arbitrary files to compromised servers.",
-        "affected": [
-          "Quantum CatDV Server",
-          "Six Apart Movable Type"
-        ],
-        "action": "Review CISA guidance and immediately patch or mitigate the affected software.",
-        "risk": "Critical",
         "relatedCves": [],
         "source": "ai"
       }
@@ -1183,6 +1211,35 @@
         "affected": [],
         "action": "Monitor the situation for further developments regarding commercial satellite use in conflict zones.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6732-1 haproxy - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00656.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Several vulnerabilities were discovered in HAProxy, a fast and reliable\nload balancing reverse proxy, which could result in denial of service.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6732-1",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Debian has issued a security update for HAProxy to address several discovered vulnerabilities. These flaws could potentially be exploited to cause a denial of service.",
+        "whyItMatters": "Unpatched denial of service vulnerabilities in load balancing reverse proxies can lead to widespread service outages and disruption of critical web traffic.",
+        "affected": [
+          "HAProxy"
+        ],
+        "action": "Apply the latest security update provided by Debian.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -1462,35 +1519,6 @@
         ],
         "action": "Apply the latest kernel updates provided by your vendor.",
         "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-23T19:36:16.000Z",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
-      "categories": [
-        "Vulnerability",
-        "AI Security",
-        "Vendor Advisory",
-        "Open Source"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Anthropic announced that open-source maintainers have fixed 21,337 vulnerabilities discovered by its opt-in OSS Scanner since October 2026. Alongside this milestone, the company released an updated version of the AI-powered scanning tool.",
-        "whyItMatters": "This highlights the growing scale and effectiveness of AI-driven vulnerability discovery in securing open-source software supply chains.",
-        "affected": [],
-        "action": "Review open-source repositories for available patches and update dependencies.",
-        "risk": "News",
         "relatedCves": [],
         "source": "ai"
       }
@@ -2089,34 +2117,6 @@
       }
     },
     {
-      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-23T10:00:34.000Z",
-      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
-      "categories": [
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
       "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
       "source": "Infosecurity Magazine",
@@ -2476,6 +2476,68 @@
         ],
         "action": "Apply the latest security patches provided by SonicWall immediately.",
         "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6731-1 spip - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00655.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Several vulnerabilities were discovered in SPIP, a website engine for\npublishing, which could result in cross-site scripting, server-side\nrequest forgery, cross-site request forgery, cache poisoning,\ndeserialization of u",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Several security vulnerabilities have been discovered in the SPIP website publishing engine. These flaws could potentially lead to cross-site scripting, server-side request forgery, cross-site request forgery, cache poisoning, and insecure deserialization.",
+        "whyItMatters": "Unpatched vulnerabilities in content management systems like SPIP can be exploited by attackers to compromise website integrity, manipulate cached content, or execute unauthorized actions.",
+        "affected": [
+          "SPIP"
+        ],
+        "action": "Apply the security update provided by the vendor.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6727-2 sudo - regression update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00654.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "The sudo update released as DSA 6727-1 introduced a regression caused by a bug\nin the libsss-sudo library from the sssd package (more details on the sssd\nissue can be found at https://github.com/SSSD/sssd/issues/9838). I",
+      "categories": [
+        "Open Source",
+        "Vendor Advisory"
+      ],
+      "tags": [
+        "GitHub"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A previously released sudo security update introduced a software regression due to a bug in the libsss-sudo library from the sssd package. This update provides a fix for the regression issue.",
+        "whyItMatters": "Unresolved regressions in core privilege-escalation tools like sudo can disrupt system administration and potentially cause unexpected service disruptions.",
+        "affected": [
+          "sudo",
+          "libsss-sudo",
+          "sssd"
+        ],
+        "action": "Apply the updated sudo and sssd packages to resolve the regression.",
+        "risk": "Medium",
         "relatedCves": [],
         "source": "ai"
       }
@@ -3258,32 +3320,6 @@
       }
     },
     {
-      "title": "How I taught a fly to detect vishing emails",
-      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-22T08:00:17.000Z",
-      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A Kaspersky expert has developed an experimental algorithm utilizing the Drosophila connectome to detect TOAD attacks. The project explores whether mapping a fruit fly's brain neural network can effectively identify vishing emails.",
-        "whyItMatters": "It represents an innovative, albeit unconventional, approach to applying biological neural networks to cybersecurity threat detection.",
-        "affected": [],
-        "action": "Monitor ongoing research for practical cybersecurity applications.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Prompt Injection is a Systems Security Problem",
       "link": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
       "source": "Bishop Fox",
@@ -3454,6 +3490,63 @@
         "affected": [],
         "action": "Monitor ongoing law enforcement investigations regarding the ShinyHunters group.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6730-1 lemonldap-ng - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00653.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Multiple vulnerabilities were discovered in LemonLDAP::NG, a Web-SSO\nsystem, which may result in authentication bypass, privilege escalation,\ninformation disclosure, cross-site scripting, server-side request\nforgery or d",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple vulnerabilities have been discovered in the LemonLDAP::NG Web-SSO system. These security flaws may result in authentication bypass, privilege escalation, information disclosure, cross-site scripting, and server-side request forgery.",
+        "whyItMatters": "Unpatched Web-SSO systems can allow attackers to bypass authentication and compromise sensitive enterprise environments.",
+        "affected": [
+          "LemonLDAP::NG"
+        ],
+        "action": "Update LemonLDAP::NG to the latest security release.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6729-1 mediawiki - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00652.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Multiple security issues were discovered in MediaWiki, a website engine\nfor collaborative work, which could result in information disclosure,\nclickjacking, open redirects, authorisation bypass, cross-site\nscripting or de",
+      "categories": [
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple security issues were discovered in the MediaWiki website engine. These vulnerabilities could potentially result in information disclosure, clickjacking, open redirects, authorisation bypass, cross-site scripting, or other security risks.",
+        "whyItMatters": "Unpatched vulnerabilities in MediaWiki can expose collaborative websites to various attacks, compromising user data and platform integrity.",
+        "affected": [
+          "MediaWiki"
+        ],
+        "action": "Update MediaWiki to the latest security release provided by your distributor.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -3877,34 +3970,6 @@
       }
     },
     {
-      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
-      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-21T10:00:34.000Z",
-      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
       "source": "WeLiveSecurity",
@@ -4010,6 +4075,96 @@
         "affected": [],
         "action": "Listen to the podcast episode for the latest threat updates.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6728-1 webkit2gtk - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00651.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "The following vulnerabilities have been discovered in the WebKitGTK\nweb engine:\n\nCVE-2026-112702\n\n    Michael Townley, kaffeindecaf, Tristan Madani, Sridhar P and an\n    anonymous researcher discovered that processing ma",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-112702"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple vulnerabilities have been discovered in the WebKitGTK web engine, as detailed in Debian security advisory DSA-6728-1. The truncated text specifically mentions CVE-2026-112702, discovered by several security researchers.",
+        "whyItMatters": "Unpatched vulnerabilities in web engines like WebKitGTK can potentially lead to arbitrary code execution or other security compromises when processing malicious content.",
+        "affected": [
+          "webkit2gtk"
+        ],
+        "action": "Update the webkit2gtk package to the latest security version provided by your distributor.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-112702"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6727-1 sudo - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00650.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Multiple vulnerabilities were fixed in sudo, a program designed to provide\nlimited super user privileges to specific users.\n\nIssue without CVE ID\n\n    nihmune discovered that sudoedit, a program designed to allow specifi",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Debian has issued a security update, DSA-6727-1, to fix multiple vulnerabilities in the sudo package. The advisory notes an issue involving sudoedit discovered by nihmune.",
+        "whyItMatters": "Unpatched vulnerabilities in sudo can potentially allow unauthorized privilege escalation or misuse of superuser capabilities.",
+        "affected": [
+          "sudo"
+        ],
+        "action": "Apply the latest security update for sudo provided by your distribution vendor.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6726-1 davical - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00649.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "summary": "Multiple security issues were discovered in the DAViCal CalDAV server,\nwhich could result in information disclosure, bypass of permission\nchecks or privilege escalation.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-",
+      "categories": [
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple security issues have been discovered in the DAViCal CalDAV server. These vulnerabilities could lead to information disclosure, permission bypasses, or privilege escalation.",
+        "whyItMatters": "Unpatched vulnerabilities in server software can allow unauthorized users to access sensitive data or gain elevated privileges.",
+        "affected": [
+          "DAViCal CalDAV server"
+        ],
+        "action": "Update the DAViCal package to the latest secure version provided by Debian.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -4355,35 +4510,6 @@
       }
     },
     {
-      "title": "A new Rekoobe variant seen in the wild",
-      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-18T08:00:20.000Z",
-      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
-      "categories": [
-        "Malware",
-        "Open Source"
-      ],
-      "tags": [
-        "Linux"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Kaspersky GERT has discovered a new variant of the Rekoobe backdoor that specifically targets Linux systems. This malware is based on the open-source Tiny SHell, utilizes XOR and AES encryption, and modifies the SELinux context to evade detection.",
-        "whyItMatters": "It introduces a stealthier threat to Linux environments by leveraging encryption and SELinux manipulation to maintain unauthorized access.",
-        "affected": [],
-        "action": "Monitor Linux systems for suspicious SELinux modifications and unknown Tiny SHell derivations.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "source": "Google Project Zero",
@@ -4498,33 +4624,6 @@
         "whyItMatters": "Staying informed on daily threat intelligence briefings helps security professionals track emerging vulnerabilities and trends.",
         "affected": [],
         "action": "Listen to the podcast for the latest daily threat updates.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "link": "https://isc.sans.edu/diary/rss/33636",
-      "source": "SANS ISC",
-      "publishedAt": "2026-12-18T01:04:20.000Z",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, you",
-      "categories": [
-        "Vulnerability",
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "This article discusses the importance of proactive leadership communication during cybersecurity incident management. It emphasizes how security teams handle major vulnerabilities under high-pressure conditions.",
-        "whyItMatters": "Effective leadership communication is crucial for coordinating swift and organized responses to major security incidents.",
-        "affected": [],
-        "action": "Implement proactive leadership communication strategies for incident management.",
         "risk": "News",
         "relatedCves": [],
         "source": "ai"
@@ -4786,35 +4885,6 @@
         ],
         "action": "No action required; informational.",
         "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Threat landscape for industrial automation systems. Q3 2026",
-      "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-17T14:28:47.000Z",
-      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
-      "categories": [
-        "Ransomware",
-        "Malware"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "high",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
-        "whyItMatters": "Significant risk to affected systems; prioritize review.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Monitor for indicators of compromise.",
-        "risk": "High",
         "relatedCves": [],
         "source": "heuristic"
       }
@@ -5562,36 +5632,6 @@
       }
     },
     {
-      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "link": "https://securelist.com/python-pickle-exploitation/122317/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-16T08:00:30.000Z",
-      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-      "categories": [
-        "Vulnerability",
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Threat actors are exploiting Python's pickle format to achieve stealthy code execution through infected AI models hosted on Hugging Face. The attack vector also utilizes hidden threats embedded within PyInstaller files.",
-        "whyItMatters": "This technique allows attackers to compromise machine learning pipelines and user systems by leveraging trusted repositories and standard deployment tools for malicious code execution.",
-        "affected": [
-          "Hugging Face AI models using Python pickle format",
-          "PyInstaller files"
-        ],
-        "action": "Avoid downloading or executing untrusted Python pickle files and machine learning models from unknown sources.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
@@ -5747,35 +5787,6 @@
           "Azure SQL Database"
         ],
         "action": "Review the Azure Monitor documentation to start using the new replication lag metric.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog Security",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agen",
-      "categories": [
-        "AI Security",
-        "Open Source"
-      ],
-      "tags": [
-        "GitHub"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A recent analysis with Microsoft's AI for Good Lab showed that GitHub Copilot Fusion used 41 percent less energy per attempt than the runner-up on Terminal-Bench 4.1. This highlights the energy efficiency of the coding agent in handling specific technical tasks.",
-        "whyItMatters": "It demonstrates how AI coding tools can significantly reduce computational energy consumption during software development tasks.",
-        "affected": [],
-        "action": "Review the energy efficiency benchmarks for AI coding tools if relevant to your sustainability goals.",
         "risk": "News",
         "relatedCves": [],
         "source": "ai"
