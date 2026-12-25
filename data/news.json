@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:23:07.753Z",
+  "updatedAt": "2026-12-25T17:43:01.785Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -28,6 +28,134 @@
       }
     },
     {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T15:53:47.000Z",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL c",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "Docker"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Adminer released version 6.3.4 to address a critical pre-authentication remote code execution vulnerability on the login page affecting PostgreSQL. However, the official Docker image for Adminer is still shipping with the vulnerable version.",
+        "whyItMatters": "Unauthenticated attackers can exploit this flaw to execute arbitrary code on the underlying web server.",
+        "affected": [
+          "Adminer versions prior to 6.3.4",
+          "Adminer official Docker image prior to 6.3.4"
+        ],
+        "action": "Update Adminer to version 6.3.4 immediately and verify Docker deployments.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-25T15:21:32.000Z",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "categories": [
+        "Malware"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Google security researchers discovered a year-old backdoor in Debian's Anacron packages that allows threat actors to gain root privileges on Linux systems. The vulnerability affects popular distributions including Debian, Ubuntu, and Kali Linux.",
+        "whyItMatters": "It grants attackers with limited system access the ability to completely compromise the underlying operating system.",
+        "affected": [
+          "Debian Anacron packages",
+          "Ubuntu Anacron packages",
+          "Kali Linux Anacron packages"
+        ],
+        "action": "Update the affected Anacron packages immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "source": "SecurityWeek",
+      "publishedAt": "2026-12-25T12:33:46.000Z",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.\nThe post In Other News: RSA Quantum Research, Polis",
+      "categories": [
+        "Vulnerability",
+        "Threat Intel",
+        "Incident Response",
+        "Research"
+      ],
+      "tags": [
+        "Windows",
+        "Android"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A recent news roundup highlights several cybersecurity incidents, including RSA quantum research, hacks on Polish energy firms, and an unpatched Windows SMB flaw. Additional stories mentioned involve a USPS cyber incident, Chinese espionage against The Intercept, and the MOTT.ADB Android botnet.",
+        "whyItMatters": "These diverse incidents highlight a wide range of active cyber threats spanning critical infrastructure, government services, and mobile platforms.",
+        "affected": [
+          "Windows SMB",
+          "Android devices"
+        ],
+        "action": "Monitor vendor advisories for updates on these emerging threats.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "USN-9926-1: Anacron vulnerability",
+      "link": "https://ubuntu.com/security/notices/USN-9926-1",
+      "source": "Canonical Ubuntu Security",
+      "publishedAt": "2026-12-25T10:15:48.000Z",
+      "summary": "Charlie Schaezlein discovered that Anacron contained a hidden backdoor\nin code that verified job script hashes. A local attacker could\npossibly use this issue to execute arbitrary code as an administrator.",
+      "categories": [
+        "Malware",
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Charlie Schaezlein discovered a hidden backdoor in Anacron's job script hash verification code. A local attacker could exploit this vulnerability to execute arbitrary code with administrator privileges.",
+        "whyItMatters": "This vulnerability allows local attackers to achieve administrative code execution through a compromised verification mechanism.",
+        "affected": [
+          "Anacron"
+        ],
+        "action": "Update Anacron to the latest patched version immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "link": "https://isc.sans.edu/diary/rss/33654",
       "source": "SANS ISC",
@@ -51,6 +179,67 @@
         ],
         "action": "Review the documentation for the new distribution statistics feature.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T10:01:01.000Z",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
+      "categories": [
+        "Malware"
+      ],
+      "tags": [
+        "Chrome"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
+        "whyItMatters": "Background context; no immediate action expected.",
+        "affected": [
+          "Chrome"
+        ],
+        "risk": "News",
+        "action": "Monitor for indicators of compromise.",
+        "relatedCves": [],
+        "source": "heuristic"
+      }
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-25T09:15:38.000Z",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this wee",
+      "categories": [
+        "Vendor Advisory",
+        "Open Source"
+      ],
+      "tags": [
+        "Nginx"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A security researcher discovered three client certificate bypass vulnerabilities in wolfSSL where a failed connection attempt altered the trusted certificate authorities for subsequent requests on an nginx server. All three issues have been patched by the vendor.",
+        "whyItMatters": "This flaw could allow unauthorized clients to bypass authentication checks following a rejected connection attempt.",
+        "affected": [
+          "wolfSSL"
+        ],
+        "action": "Update wolfSSL to the latest patched version.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -443,33 +632,6 @@
         "affected": [],
         "action": "Audit payment pages for unauthorized scripts and monitor for data exfiltration.",
         "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T14:06:20.000Z",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office ",
-      "categories": [
-        "AI Security",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Recent cyber threats include the hijacking of a newsroom's confidential tip line and government websites in Australia being taken offline. These incidents are part of a broader wave of security challenges reported in recent threat intelligence updates.",
-        "whyItMatters": "Unidentified attackers are successfully compromising critical public and media communication channels, highlighting ongoing vulnerabilities in government and journalistic infrastructure.",
-        "affected": [],
-        "action": "Review organizational tip line security and monitor government web infrastructure for unauthorized disruptions.",
-        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -872,63 +1034,6 @@
       }
     },
     {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T09:24:19.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog,",
-      "categories": [
-        "Threat Intel",
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Cybersecurity researchers discovered a coordinated campaign abusing over 40 Hugging Face repositories to test attacks against AI model infrastructure. The malicious activity was uncovered by JFrog while analyzing emerging threats to artificial intelligence ecosystems.",
-        "whyItMatters": "This campaign highlights how threat actors are actively experimenting with methods to compromise AI infrastructure and model repositories.",
-        "affected": [
-          "Hugging Face repositories"
-        ],
-        "action": "Monitor Hugging Face repositories for unauthorized or suspicious testing activities targeting AI infrastructure.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-24T09:24:16.000Z",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "critical",
-      "breaking": true,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "European cybersecurity agencies have warned that multiple critical vulnerabilities impacting Trellix HX appliances are currently under active exploitation. The flaws include a severe remote command execution vulnerability rated with the maximum CVSS score of 10.0.",
-        "whyItMatters": "Active exploitation of critical vulnerabilities in enterprise security appliances poses an immediate risk of complete system compromise.",
-        "affected": [
-          "Trellix HX appliances"
-        ],
-        "action": "Patch Trellix HX appliances immediately to mitigate active exploitation risks.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
       "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
       "source": "Malwarebytes Labs",
@@ -1041,6 +1146,35 @@
         ],
         "action": "Remove any suspicious Muse or fake Meta apps from your device and secure your Facebook account.",
         "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-24T08:00:08.000Z",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "Windows",
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky discusses the engineering challenges and solutions involved in building detection logic for Windows and Linux OS vulnerabilities within Kaspersky Vulnerability Management. The article outlines their approach to overcoming obstacles in accurate vulnerability identification.",
+        "whyItMatters": "Understanding how security vendors build vulnerability detection logic helps organizations evaluate the reliability of their asset management and threat detection tools.",
+        "affected": [],
+        "action": "Read the article to understand Kaspersky's vulnerability detection methodology.",
+        "risk": "News",
         "relatedCves": [],
         "source": "ai"
       }
@@ -1578,35 +1712,6 @@
       }
     },
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-23T18:33:14.000Z",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "categories": [
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The World Wide Web Consortium (W3C) suffered a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. In response to the incident, the organization has forced a reset of all account passwords.",
-        "whyItMatters": "This breach compromises sensitive internal data and proprietary source code, posing significant security and privacy risks to the organization and its members.",
-        "affected": [
-          "W3C account systems",
-          "W3C internal databases"
-        ],
-        "action": "Reset your W3C account password immediately if you have one.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "House leaders press financial industry on quantum-era encryption",
       "link": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
       "source": "CyberScoop",
@@ -1660,39 +1765,6 @@
           "Linux kernel NVIDIA Tegra"
         ],
         "action": "Apply the latest Linux kernel updates provided by your vendor.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "USN-9921-1: Linux kernel vulnerabilities",
-      "link": "https://ubuntu.com/security/notices/USN-9921-1",
-      "source": "Canonical Ubuntu Security",
-      "publishedAt": "2026-12-23T18:08:03.000Z",
-      "summary": "Several security issues were discovered in the Linux kernel.\nAn attacker could possibly use these to compromise the system.\nThis update corrects flaws in the following subsystems:\n  - Network drivers;\n  - Ext4 file syste",
-      "categories": [
-        "Vulnerability",
-        "Incident Response",
-        "Open Source",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Linux"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Several security vulnerabilities have been discovered in the Linux kernel affecting network drivers and the Ext4 file system. An attacker could potentially exploit these flaws to compromise the affected system.",
-        "whyItMatters": "Kernel-level vulnerabilities can allow attackers to fully compromise the operating system, making timely patching critical for maintaining infrastructure security.",
-        "affected": [
-          "Linux kernel (Network drivers, Ext4 file system)"
-        ],
-        "action": "Apply the latest Linux kernel updates provided by your distribution.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
@@ -2117,6 +2189,34 @@
       }
     },
     {
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-23T10:00:34.000Z",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A Kaspersky expert detailed a Web3 security incident involving the Verus-Ethereum bridge where valid notary signatures and inconsistent parsers resulted in millions of dollars in losses. The attack exploited weak value checks and parser discrepancies to bypass security controls.",
+        "whyItMatters": "This incident demonstrates how subtle discrepancies in data parsing and weak value validation can lead to catastrophic financial losses even when cryptographic signatures are valid.",
+        "affected": [
+          "Verus-Ethereum bridge"
+        ],
+        "action": "Audit cross-chain bridge parsers and value validation logic.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
       "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
       "source": "Infosecurity Magazine",
@@ -2164,36 +2264,6 @@
       "readTimeMin": 1,
       "aiSummary": {
         "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-23T09:22:29.000Z",
-      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.\nThe post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on Securit",
-      "categories": [
-        "Zero Day",
-        "Vulnerability",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.\nThe post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on Securit",
         "whyItMatters": "Background context; no immediate action expected.",
         "affected": [
           "Not specified"
@@ -3320,6 +3390,32 @@
       }
     },
     {
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-22T08:00:17.000Z",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A Kaspersky expert has developed an experimental algorithm utilizing the Drosophila connectome to detect TOAD attacks and vishing emails. This research explores whether mapping a fly's brain can improve the identification of social engineering threats.",
+        "whyItMatters": "It demonstrates innovative, nature-inspired approaches to detecting complex email-based phishing and vishing campaigns.",
+        "affected": [],
+        "action": "Monitor ongoing research into bio-inspired cybersecurity detection methods.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Prompt Injection is a Systems Security Problem",
       "link": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
       "source": "Bishop Fox",
@@ -3970,6 +4066,32 @@
       }
     },
     {
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-21T10:00:34.000Z",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky shares their hands-on experience and structured approach to managing SIEM operations effectively. The guide covers selecting log sources, configuring correlation rules, maintaining data quality, and provides a practical operations checklist.",
+        "whyItMatters": "Implementing structured SIEM operations improves an organization's threat detection capabilities and incident response readiness.",
+        "affected": [],
+        "action": "Review the best practices and checklist to optimize your SIEM operations.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
       "source": "WeLiveSecurity",
@@ -4510,6 +4632,35 @@
       }
     },
     {
+      "title": "A new Rekoobe variant seen in the wild",
+      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-18T08:00:20.000Z",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "categories": [
+        "Malware",
+        "Open Source"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky GERT has discovered a new variant of the Rekoobe backdoor that actively targets Linux systems in the wild. This malware is based on the open-source Tiny SHell, utilizes XOR and AES encryption, and modifies the SELinux context.",
+        "whyItMatters": "It introduces advanced stealth and encryption techniques to compromise Linux environments.",
+        "affected": [],
+        "action": "Monitor Linux systems for unauthorized SELinux context modifications and unknown Tiny SHell variants.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "source": "Google Project Zero",
@@ -4887,6 +5038,33 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-17T14:28:47.000Z",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "categories": [
+        "Ransomware",
+        "Malware"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "high",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A newly published Q3 2026 report outlines the prevailing threat landscape for industrial automation systems, detailing various blocked attacks. The statistics cover a wide range of malicious software including spyware, ransomware, miners, viruses, worms, and phishing attempts targeting ICS computers.",
+        "whyItMatters": "It provides critical statistical visibility into how industrial control systems are being targeted by diverse malware families.",
+        "affected": [],
+        "action": "Review the report to understand current ICS threat trends.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -5520,6 +5698,38 @@
       }
     },
     {
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "link": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "source": "Check Point Research",
+      "publishedAt": "2026-12-16T15:07:30.000Z",
+      "summary": "Key Findings  The Vulnerability  CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path tr",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "kev": true,
+      "poc": false,
+      "severity": "critical",
+      "breaking": true,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "CVE-2026-142748 is a critical vulnerability allowing unauthenticated attackers to execute arbitrary code on IIS servers hosting ASP.NET Framework applications using a single crafted GET request. Multiple threat actors began exploiting this flaw within the first 34 hours of its disclosure.",
+        "whyItMatters": "It enables immediate remote code execution by unauthenticated attackers against widely used web servers, leading to rapid exploitation in the wild.",
+        "affected": [
+          "IIS servers hosting ASP.NET Framework applications"
+        ],
+        "action": "Apply available security patches or mitigation measures immediately.",
+        "risk": "Critical",
+        "relatedCves": [
+          "CVE-2026-142748"
+        ],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
       "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
       "source": "Rapid7",
@@ -5575,221 +5785,6 @@
         "risk": "Medium",
         "relatedCves": [],
         "source": "heuristic"
-      }
-    },
-    {
-      "title": "Supporting the UK through the migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
-      "source": "NCSC UK",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
-      "categories": [
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "How the NCSC will help organisations renew focus on PQC migration.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-      "source": "Talos Intelligence",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-      "categories": [
-        "Research"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "This article discusses the collaborative relationship between cybersecurity researchers and public relations professionals. The goal of this partnership is to effectively communicate complex technical discoveries to a broader audience.",
-        "whyItMatters": "It highlights the importance of strategic communication in translating technical security research for the general public.",
-        "affected": [],
-        "action": "Read the article to understand PR strategies in cybersecurity.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "publishedAt": "2026-12-16T03:00:29.000Z",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
-      "categories": [
-        "AI Security",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Easy-to-use AI-based cyberattack platforms have recently caused a surge in data breaches and tech outages across corporate America and the U.S. government. Security experts warn that these accessible attack tools are intensifying the risks associated with existing technology debt.",
-        "whyItMatters": "Lowered barriers to entry for sophisticated cyberattacks mean organizations face a significantly higher volume of breaches exploiting legacy vulnerabilities.",
-        "affected": [],
-        "action": "Audit and remediate your organization's technical debt immediately.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:30.000Z",
-      "summary": "Bulletin ID: 2026-219-AWS\n Publication Date: 12/15/2026 12:00 PM PST\n \nDescription:\n \nWe identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but ",
-      "categories": [
-        "Vulnerability",
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [
-        "CVE-2026-151630"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A security vulnerability, designated as CVE-2026-151630, has been identified in the Gen1 to Gen2 migration storage generator within the AWS Amplify CLI. The issue involves the improper preservation of per-user storage permissions during the migration process.",
-        "whyItMatters": "This flaw could lead to unauthorized access or exposure of user data by incorrectly handling storage permissions during migration.",
-        "affected": [
-          "AWS Amplify CLI versions 14.4.0 up to the affected threshold"
-        ],
-        "action": "Update the AWS Amplify CLI to a patched version once available.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2026-151630"
-        ],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:13.000Z",
-      "summary": "Bulletin ID: 2026-218-AWS\n Publication Date: 12/15/2026 11:30 AM PST\n \nDescription:\n \nWe are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recom",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A security bulletin has been released addressing nine authorization, authentication, and server-side request forgery issues in Loom for AWS. All identified vulnerabilities are resolved in version 1.10.3 and later.",
-        "whyItMatters": "Unpatched authorization and request forgery vulnerabilities can allow attackers to bypass security controls and potentially compromise AWS environments.",
-        "affected": [
-          "Loom for AWS prior to version 1.10.3"
-        ],
-        "action": "Update Loom for AWS to version 1.10.3 or later.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:24:53.000Z",
-      "summary": "Bulletin ID: 2026-217-AWS\n Publication Date: 12/15/2026 11:00 AM PST\n \nDescription:\n \nWe identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An aut",
-      "categories": [
-        "Vulnerability",
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [
-        "CVE-2026-151562",
-        "CVE-2026-152803",
-        "CVE-2026-152804"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "AWS published a security bulletin regarding API authentication and authorization issues in Media Resource Manager versions prior to 1.0.4. The vulnerabilities involve flaws in the Cognito user pool configuration tracked by multiple CVEs.",
-        "whyItMatters": "These authentication issues could allow unauthorized access to sensitive API resources if left unpatched.",
-        "affected": [
-          "Media Resource Manager versions before 1.0.4"
-        ],
-        "action": "Update Media Resource Manager to version 1.0.4 or later.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2026-151562",
-          "CVE-2026-152803",
-          "CVE-2026-152804"
-        ],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
-      "link": "https://azure.microsoft.com/updates?id=583252",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-15T19:03:39.000Z",
-      "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn\r\nmore.",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Microsoft has announced the general availability of the replication_lag_seconds metric in Azure Monitor. This feature allows users to measure synchronization lag for Azure SQL Database geo replicas directly within the Azure Portal.",
-        "whyItMatters": "It improves database monitoring capabilities by providing visibility into replication delays for geo-replicated Azure SQL databases.",
-        "affected": [
-          "Azure SQL Database"
-        ],
-        "action": "Review the Azure Monitor documentation to start using the new replication lag metric.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
       }
     }
   ]
