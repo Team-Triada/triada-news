@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:19:56.168Z",
+  "updatedAt": "2026-12-26T20:51:17.915Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -23,6 +23,32 @@
         "affected": [],
         "action": "Register for the virtual event if interested in attack surface management.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-26T16:49:38.000Z",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "categories": [
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Orlando Health confirmed that recent operational disruptions were caused by an AI-powered cyberattack utilizing ARTEX. The healthcare system was forced to take its IT systems offline to contain the incident.",
+        "whyItMatters": "This incident highlights the growing threat of AI-powered cyberattacks targeting critical healthcare infrastructure and patient care systems.",
+        "affected": [],
+        "action": "Investigate healthcare network security posture and monitor for ARTEX-related threat activity.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -1085,34 +1111,6 @@
       }
     },
     {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T09:49:51.000Z",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "MongoDB has issued a warning regarding a critical vulnerability in Ops Manager that allows unauthorized users to reset the Global Owner account password. This flaw grants attackers the ability to attain full administrative privileges over the affected systems.",
-        "whyItMatters": "This vulnerability poses a severe risk because a compromised Global Owner account gives attackers complete control over critical database management infrastructure.",
-        "affected": [
-          "MongoDB Ops Manager"
-        ],
-        "action": "Apply the official security patches provided by MongoDB immediately.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
       "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
       "source": "Malwarebytes Labs",
@@ -1225,6 +1223,35 @@
         ],
         "action": "Remove any suspicious Muse or fake Meta apps from your device and secure your Facebook account.",
         "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-24T08:00:08.000Z",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "Windows",
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky discusses the engineering challenges and solutions involved in building detection logic for Windows and Linux OS vulnerabilities within Kaspersky Vulnerability Management. The article outlines their internal methodology for identifying security flaws across different operating systems.",
+        "whyItMatters": "Understanding how security vendors build vulnerability detection logic provides insight into the reliability and coverage of automated vulnerability management tools.",
+        "affected": [],
+        "action": "Review your vulnerability management tools for adequate OS coverage.",
+        "risk": "News",
         "relatedCves": [],
         "source": "ai"
       }
@@ -2182,6 +2209,34 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-23T10:00:34.000Z",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky experts analyzed a Web3 security incident involving the Verus-Ethereum bridge that resulted in millions of dollars in losses. The attack exploited valid notary signatures, differing parsers, and weak value checks to compromise the system.",
+        "whyItMatters": "This incident highlights how discrepancies in cross-chain bridge parsers and validation logic can be exploited for massive financial theft despite valid cryptographic signatures.",
+        "affected": [
+          "Verus-Ethereum bridge"
+        ],
+        "action": "Audit cross-chain bridge parsers and strengthen value validation checks.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -3354,6 +3409,32 @@
       }
     },
     {
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-22T08:00:17.000Z",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A Kaspersky expert has developed an experimental algorithm to detect vishing and TOAD attacks using the Drosophila connectome. The project explores whether the neural map of a fruit fly brain can be applied to spot phishing threats.",
+        "whyItMatters": "This research represents an innovative, biomimetic approach to improving email security and threat detection mechanisms.",
+        "affected": [],
+        "action": "Monitor ongoing research for potential future security applications.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Prompt Injection is a Systems Security Problem",
       "link": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
       "source": "Bishop Fox",
@@ -4004,6 +4085,32 @@
       }
     },
     {
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-21T10:00:34.000Z",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky shares practical insights on deploying and evolving a SIEM system, covering log source selection, correlation rule setup, and quality maintenance. The article concludes with a comprehensive operations checklist for security teams.",
+        "whyItMatters": "It provides structured guidance for organizations looking to improve their SIEM operations and incident detection capabilities.",
+        "affected": [],
+        "action": "Review the provided SIEM operations checklist to improve your log onboarding and detection rules.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
       "source": "WeLiveSecurity",
@@ -4544,6 +4651,37 @@
       }
     },
     {
+      "title": "A new Rekoobe variant seen in the wild",
+      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-18T08:00:20.000Z",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "categories": [
+        "Malware",
+        "Open Source"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky GERT has discovered a new variant of the Rekoobe backdoor that specifically targets Linux systems. This malicious software is based on the open-source Tiny SHell and utilizes advanced techniques like XOR and AES encryption alongside SELinux context manipulation.",
+        "whyItMatters": "This threat matters because it introduces a stealthy, newly evolved backdoor capable of compromising Linux environments while evading standard detection methods.",
+        "affected": [
+          "Linux systems"
+        ],
+        "action": "Monitor Linux systems for unauthorized SELinux modifications and unknown backdoor artifacts.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "source": "Google Project Zero",
@@ -4921,6 +5059,33 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-17T14:28:47.000Z",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "categories": [
+        "Ransomware",
+        "Malware"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "high",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky published its Q3 2026 threat landscape report detailing statistics on various cyberthreats blocked on industrial control system (ICS) computers. The telemetry covers common threats such as spyware, ransomware, miners, viruses, worms, and phishing attacks targeting industrial automation environments.",
+        "whyItMatters": "It highlights the ongoing and diverse range of malware families and attack vectors actively targeting industrial automation systems.",
+        "affected": [],
+        "action": "Review the threat report to understand current ICS risk trends and ensure industrial endpoints are adequately protected.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -5613,178 +5778,6 @@
         "risk": "High",
         "relatedCves": [],
         "source": "heuristic"
-      }
-    },
-    {
-      "title": "Hacking the Law",
-      "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "source": "Schneier on Security",
-      "publishedAt": "2026-12-16T12:02:57.000Z",
-      "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.\nSomeone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 2",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.\nSomeone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 2",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Supporting the UK through the migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
-      "source": "NCSC UK",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
-      "categories": [
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The UK's NCSC is assisting organizations in shifting their focus toward post-quantum cryptography migration. This initiative aims to help entities prepare their digital infrastructure for future quantum computing threats.",
-        "whyItMatters": "Quantum computing poses a severe future risk to current cryptographic standards, making early migration essential for long-term data security.",
-        "affected": [],
-        "action": "Assess current cryptographic assets to prepare for post-quantum migration.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-      "source": "Talos Intelligence",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-      "categories": [
-        "Research"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "This article discusses the importance of collaboration between cybersecurity researchers and public relations professionals. The goal is to effectively communicate complex technical discoveries to a broader audience.",
-        "whyItMatters": "Effective communication between researchers and PR ensures critical cybersecurity information reaches the public clearly and accurately.",
-        "affected": [],
-        "action": "Read the article to understand the PR and research partnership.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "publishedAt": "2026-12-16T03:00:29.000Z",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
-      "categories": [
-        "AI Security",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The proliferation of easy-to-use AI-based cyberattack platforms has caused a torrent of data breaches and tech outages across corporate America and the U.S. government. Security experts warn that these AI tools are drastically increasing successful attacks by exploiting existing technology debt.",
-        "whyItMatters": "It matters because AI attack tools lower the barrier to entry for malicious actors, turning unaddressed technology debt into immediate and severe security breaches.",
-        "affected": [],
-        "action": "Audit and remediate existing technology debt immediately.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:30.000Z",
-      "summary": "Bulletin ID: 2026-219-AWS\n Publication Date: 12/15/2026 12:00 PM PST\n \nDescription:\n \nWe identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but ",
-      "categories": [
-        "Vulnerability",
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [
-        "CVE-2026-151630"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A vulnerability, designated as CVE-2026-151630, has been identified in the Gen1 to Gen2 migration storage generator within the AWS Amplify CLI. The flaw involves the improper preservation of per-user storage permissions during the migration process.",
-        "whyItMatters": "This issue could lead to unauthorized access or exposure of sensitive user data due to incorrectly configured storage permissions.",
-        "affected": [
-          "AWS Amplify CLI versions 14.4.0 and later (up to the affected threshold)"
-        ],
-        "action": "Update the AWS Amplify CLI to a patched version once available and review migration storage permissions.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2026-151630"
-        ],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:13.000Z",
-      "summary": "Bulletin ID: 2026-218-AWS\n Publication Date: 12/15/2026 11:30 AM PST\n \nDescription:\n \nWe are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recom",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Nine authorization, authentication, and server-side request forgery issues have been identified in Loom for AWS. These vulnerabilities can be resolved by updating to version 1.10.3 or later.",
-        "whyItMatters": "Unpatched authorization and SSRF flaws could allow attackers to bypass security controls and access unauthorized internal resources.",
-        "affected": [
-          "Loom for AWS < 1.10.3"
-        ],
-        "action": "Update Loom for AWS to version 1.10.3 or later.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
       }
     }
   ]
