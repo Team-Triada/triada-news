@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:43:00.885Z",
+  "updatedAt": "2026-12-27T23:48:26.100Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -135,6 +135,35 @@
           "Wireshark prior to 5.0.1"
         ],
         "action": "Update Wireshark to version 5.0.1.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6733-1 emacs - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2026/msg00657.html",
+      "source": "Debian Security",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Multiple security vulnerabilities were discovered in GNU Emacs, which\ncould result in arbitrary command execution.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6733-1",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Multiple security vulnerabilities have been discovered in GNU Emacs. These flaws could potentially allow attackers to achieve arbitrary command execution.",
+        "whyItMatters": "Arbitrary command execution allows attackers to run malicious code on affected systems, posing a severe threat to system integrity.",
+        "affected": [
+          "GNU Emacs"
+        ],
+        "action": "Apply the latest security updates provided by Debian.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
@@ -449,41 +478,6 @@
         ],
         "action": "Update the affected Anacron packages immediately.",
         "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-25T12:33:46.000Z",
-      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.\nThe post In Other News: RSA Quantum Research, Polis",
-      "categories": [
-        "Vulnerability",
-        "Threat Intel",
-        "Incident Response",
-        "Research"
-      ],
-      "tags": [
-        "Windows",
-        "Android"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A recent news roundup highlights several cybersecurity incidents, including RSA quantum research, hacks on Polish energy firms, and an unpatched Windows SMB flaw. Additional stories mentioned involve a USPS cyber incident, Chinese espionage against The Intercept, and the MOTT.ADB Android botnet.",
-        "whyItMatters": "These diverse incidents highlight a wide range of active cyber threats spanning critical infrastructure, government services, and mobile platforms.",
-        "affected": [
-          "Windows SMB",
-          "Android devices"
-        ],
-        "action": "Monitor vendor advisories for updates on these emerging threats.",
-        "risk": "News",
         "relatedCves": [],
         "source": "ai"
       }
@@ -967,94 +961,6 @@
       }
     },
     {
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-24T12:34:14.000Z",
-      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.\nThe post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
-      "categories": [
-        "Vulnerability",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "CISA has ordered urgent fixes for two zero-day vulnerabilities affecting Quantum CatDV. These flaws could allow unauthorized attackers to create and utilize administrator accounts to gain access to the application.",
-        "whyItMatters": "Unpatched zero-day vulnerabilities actively targeted or capable of granting administrative access pose an immediate risk of full system compromise.",
-        "affected": [
-          "Quantum CatDV"
-        ],
-        "action": "Apply the urgent fixes ordered by CISA immediately.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-24T12:25:47.000Z",
-      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.\nThe post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Three vulnerabilities in Movable Type are currently being exploited in active attacks. These security flaws allow malicious actors to execute operating system commands and access sensitive information.",
-        "whyItMatters": "Active exploitation of these vulnerabilities poses an immediate and severe risk to organizations utilizing Movable Type, as attackers can achieve remote code execution and data theft.",
-        "affected": [
-          "Movable Type"
-        ],
-        "action": "Apply the latest security patches immediately.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-24T12:19:04.000Z",
-      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.\nThe post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on Se",
-      "categories": [
-        "Zero Day",
-        "Vulnerability",
-        "Threat Intel",
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A threat actor exploited a zero-day vulnerability to breach ScyllaDB's cloud environments. The unauthorized access exposed customer data and source code across development, CI/CD, and production systems.",
-        "whyItMatters": "This breach is critical because it compromises sensitive customer data and core proprietary source code via an unpatched zero-day vulnerability.",
-        "affected": [
-          "ScyllaDB Cloud"
-        ],
-        "action": "Investigate infrastructure logs and apply security patches as soon as ScyllaDB releases advisories.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Anthropic’s 222 Cryptography Research Results",
       "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "source": "Schneier on Security",
@@ -1220,34 +1126,6 @@
       }
     },
     {
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-24T08:59:53.000Z",
-      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.\nThe post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on",
-      "categories": [
-        "AI Security"
-      ],
-      "tags": [
-        "Palo Alto"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Palo Alto Networks has reportedly agreed to acquire Terra Security in a deal valued at 500 million dollars. This acquisition aims to integrate Terra's artificial intelligence-powered penetration testing and red teaming capabilities into the Cortex platform.",
-        "whyItMatters": "It expands Palo Alto Networks' security offerings by incorporating advanced AI-driven testing tools into their existing ecosystem.",
-        "affected": [],
-        "action": "Monitor for future updates on the integration of Terra Security features into Palo Alto products.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
       "source": "Graham Cluley",
@@ -1304,34 +1182,6 @@
         "affected": [],
         "action": "Review your vulnerability management tools for adequate OS coverage.",
         "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-24T06:29:15.000Z",
-      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.\nThe post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared",
-      "categories": [
-        "AI Security",
-        "Vendor Advisory",
-        "Open Source"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Open source maintainers have successfully patched approximately 21,000 security issues out of more than 85,000 reports generated by Anthropic's OSS Scanner since October. This ongoing remediation effort highlights the role of AI-driven scanning tools in identifying vulnerabilities across open source repositories.",
-        "whyItMatters": "It demonstrates how AI-assisted vulnerability scanners can surface massive volumes of security issues that require developer intervention.",
-        "affected": [],
-        "action": "Review and patch any security issues reported by automated scanners in your repositories.",
-        "risk": "Medium",
         "relatedCves": [],
         "source": "ai"
       }
@@ -2089,33 +1939,6 @@
       }
     },
     {
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-23T13:49:52.000Z",
-      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.\nThe post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared ",
-      "categories": [
-        "Threat Intel",
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "An AI-assisted cyber espionage campaign has targeted more than 130 organizations across the US and Europe. The affected entities include aerospace and defense firms, weapons manufacturers, component suppliers, and policy institutions.",
-        "whyItMatters": "This campaign threatens critical national security infrastructure by targeting sensitive aerospace and defense supply chains.",
-        "affected": [],
-        "action": "Review network logs and monitor for unauthorized access to sensitive aerospace and defense data.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
       "source": "Graham Cluley",
@@ -2232,34 +2055,6 @@
         "relatedCves": [
           "CVE-2026-125615"
         ],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-23T11:49:58.000Z",
-      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.\nThe post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-      "categories": [
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.\nThe post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "No action required; informational.",
-        "risk": "News",
-        "relatedCves": [],
         "source": "heuristic"
       }
     },
@@ -4309,34 +4104,6 @@
       }
     },
     {
-      "title": "DSA-6726-1 davical - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00649.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "Multiple security issues were discovered in the DAViCal CalDAV server,\nwhich could result in information disclosure, bypass of permission\nchecks or privilege escalation.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-",
-      "categories": [
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple security issues have been discovered in the DAViCal CalDAV server. These vulnerabilities could lead to information disclosure, permission bypasses, or privilege escalation.",
-        "whyItMatters": "Unpatched vulnerabilities in server software can allow unauthorized users to access sensitive data or gain elevated privileges.",
-        "affected": [
-          "DAViCal CalDAV server"
-        ],
-        "action": "Update the DAViCal package to the latest secure version provided by Debian.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Friday Squid Blogging: Two Hours of Squid",
       "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "source": "Schneier on Security",
@@ -5778,6 +5545,247 @@
         "risk": "High",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "Hacking the Law",
+      "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "source": "Schneier on Security",
+      "publishedAt": "2026-12-16T12:02:57.000Z",
+      "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.\nSomeone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 2",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.\nSomeone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 2",
+        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
+        "affected": [
+          "Not specified"
+        ],
+        "risk": "Medium",
+        "action": "Review advisory for affected versions and patch on your normal cycle.",
+        "relatedCves": [],
+        "source": "heuristic"
+      }
+    },
+    {
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "source": "NCSC UK",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
+      "categories": [
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "The UK's NCSC is assisting organizations with the strategic migration to post-quantum cryptography. This initiative aims to help secure systems against future quantum computing threats.",
+        "whyItMatters": "Quantum computing poses a long-term threat to current encryption standards, making proactive migration essential for national security and data protection.",
+        "affected": [],
+        "action": "Assess your organization's cryptographic inventory and prepare for post-quantum migration.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "source": "Talos Intelligence",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+      "categories": [
+        "Research"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A PR manager discusses the importance of collaboration between cybersecurity researchers and public relations professionals. The goal of this partnership is to effectively communicate complex technical discoveries to a broader public audience.",
+        "whyItMatters": "Effective communication between researchers and the public ensures critical security insights are understood and acted upon widely.",
+        "affected": [],
+        "action": "Read the article to understand PR strategies in cybersecurity.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "link": "https://securelist.com/python-pickle-exploitation/122317/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-16T08:00:30.000Z",
+      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+      "categories": [
+        "Vulnerability",
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Threat actors are exploiting Python's pickle format to achieve stealthy code execution through infected AI models hosted on Hugging Face. The attack also leverages hidden threats within PyInstaller files to compromise systems.",
+        "whyItMatters": "This technique allows malicious actors to execute arbitrary code via trusted AI development tools and platforms, posing a significant supply chain risk.",
+        "affected": [
+          "Hugging Face AI models using pickle",
+          "PyInstaller"
+        ],
+        "action": "Audit and restrict the use of untrusted Python pickle files and third-party AI models.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "publishedAt": "2026-12-16T03:00:29.000Z",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
+      "categories": [
+        "AI Security",
+        "Government"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "The proliferation of easy-to-use AI-based cyberattack platforms has caused a torrent of data breaches and tech outages across corporate America and the U.S. government. Security experts warn that these AI attack tools are rapidly exploiting existing technological debt.",
+        "whyItMatters": "It matters because accessible AI attack tools drastically lower the barrier of entry for malicious actors, accelerating the exploitation of organizational vulnerabilities at scale.",
+        "affected": [],
+        "action": "Audit and remediate technical debt across all corporate and government systems immediately.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
+      "source": "AWS Security Bulletins",
+      "publishedAt": "2026-12-15T21:25:30.000Z",
+      "summary": "Bulletin ID: 2026-219-AWS\n Publication Date: 12/15/2026 12:00 PM PST\n \nDescription:\n \nWe identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but ",
+      "categories": [
+        "Vulnerability",
+        "Cloud"
+      ],
+      "tags": [
+        "AWS"
+      ],
+      "cves": [
+        "CVE-2026-151630"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A vulnerability, CVE-2026-151630, has been identified in the Gen1 to Gen2 migration storage generator within the AWS Amplify CLI. The flaw involves the improper preservation of per-user storage permissions during the migration process.",
+        "whyItMatters": "This issue could lead to unauthorized access or improper configuration of user storage permissions for applications migrated to Gen2.",
+        "affected": [
+          "AWS Amplify CLI versions 14.4.0 up to..."
+        ],
+        "action": "Update the AWS Amplify CLI to a patched version once available.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-151630"
+        ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
+      "source": "AWS Security Bulletins",
+      "publishedAt": "2026-12-15T21:25:13.000Z",
+      "summary": "Bulletin ID: 2026-218-AWS\n Publication Date: 12/15/2026 11:30 AM PST\n \nDescription:\n \nWe are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recom",
+      "categories": [
+        "Cloud"
+      ],
+      "tags": [
+        "AWS"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Nine authorization, authentication, and server-side request forgery issues have been identified in Loom for AWS. Upgrading to version 1.10.3 or later resolves all of the reported vulnerabilities.",
+        "whyItMatters": "These vulnerabilities could allow unauthorized access or server-side request forgery if left unpatched in cloud environments.",
+        "affected": [
+          "Loom for AWS < 1.10.3"
+        ],
+        "action": "Upgrade Loom for AWS to version 1.10.3 or later.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
+      "source": "AWS Security Bulletins",
+      "publishedAt": "2026-12-15T21:24:53.000Z",
+      "summary": "Bulletin ID: 2026-217-AWS\n Publication Date: 12/15/2026 11:00 AM PST\n \nDescription:\n \nWe identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An aut",
+      "categories": [
+        "Vulnerability",
+        "Cloud"
+      ],
+      "tags": [
+        "AWS"
+      ],
+      "cves": [
+        "CVE-2026-151562",
+        "CVE-2026-152803",
+        "CVE-2026-152804"
+      ],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "AWS has identified API authentication and authorization issues in the Media Resource Manager affecting versions prior to 1.0.4. These vulnerabilities involve improper Cognito user pool configurations.",
+        "whyItMatters": "These authentication flaws could allow unauthorized access to sensitive media resource management functions.",
+        "affected": [
+          "Media Resource Manager < 1.0.4"
+        ],
+        "action": "Upgrade Media Resource Manager to version 1.0.4 or later.",
+        "risk": "High",
+        "relatedCves": [
+          "CVE-2026-151562",
+          "CVE-2026-152803",
+          "CVE-2026-152804"
+        ],
+        "source": "ai"
       }
     }
   ]
