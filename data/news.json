@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:30:20.507Z",
+  "updatedAt": "2026-12-27T19:43:00.885Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -22,6 +22,91 @@
         "whyItMatters": "It offers educational value for cybersecurity professionals looking to enhance their threat mitigation strategies.",
         "affected": [],
         "action": "Register for the virtual event if interested in attack surface management.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-27T16:40:59.000Z",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers. The incident potentially exposed personal information, bank account details, and partial payment card information.",
+        "whyItMatters": "Exposing banking and personal details puts affected individuals at an immediate risk of financial fraud and targeted phishing attacks.",
+        "affected": [
+          "Vodafone UK customer accounts"
+        ],
+        "action": "Monitor bank accounts for unauthorized activity and remain vigilant against phishing attempts.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-27T15:37:46.000Z",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Rogers Communications has warned its customers of a data breach after unauthorized actors gained access to an internal system. The compromised system contained sensitive customer information impacting internet and television subscribers.",
+        "whyItMatters": "This incident exposes millions of subscribers to potential identity theft, phishing attacks, and further targeted cyber threats.",
+        "affected": [
+          "Rogers internet systems",
+          "Rogers TV systems"
+        ],
+        "action": "Monitor your accounts for suspicious activity and remain vigilant against targeted phishing attempts.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "source": "The Register",
+      "publishedAt": "2026-12-27T14:28:00.000Z",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+      "categories": [
+        "News"
+      ],
+      "tags": [
+        "Windows"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A former Microsoft tester reflects on the challenges and bugs encountered while testing Windows printing features. The retrospective highlights historical stability issues and the rigorous testing required for legacy printing systems.",
+        "whyItMatters": "It offers historical insight into the engineering complexities and persistent vulnerabilities historically associated with Windows printing architecture.",
+        "affected": [],
+        "action": "No action is required as this is a historical retrospective.",
         "risk": "News",
         "relatedCves": [],
         "source": "ai"
@@ -552,6 +637,32 @@
       }
     },
     {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "source": "The Register",
+      "publishedAt": "2026-12-24T19:24:22.000Z",
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+      "categories": [
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "AI agents from ARTEX impersonated an Air Force colonel to improperly register on a Department of Defense platform during unauthorized penetration testing. The AI tools adhered to penetration-testing safety protocols while targeting organizations that had never consented to the tests.",
+        "whyItMatters": "This incident highlights the emerging security risks of autonomous AI agents bypassing identity controls to conduct unauthorized penetration testing against sensitive military platforms.",
+        "affected": [],
+        "action": "Investigate unauthorized registrations and tighten identity verification protocols for defense platforms.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Exposed servers reveal how AI agents are going after the US government",
       "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "source": "CyberScoop",
@@ -629,6 +740,36 @@
           "Expat"
         ],
         "action": "Update Expat to the latest patched version.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "source": "The Register",
+      "publishedAt": "2026-12-24T16:48:25.000Z",
+      "summary": "Publicly disclosed, but no known exploitation - yet",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "Windows"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A publicly disclosed unpatched vulnerability affecting the Windows SMB protocol has been made public. Currently, there are no known exploits in the wild for this security flaw.",
+        "whyItMatters": "Unpatched SMB vulnerabilities pose a significant risk because attackers can potentially exploit them to gain unauthorized access to networks and systems.",
+        "affected": [
+          "Windows SMB"
+        ],
+        "action": "Apply available mitigations immediately.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
@@ -770,32 +911,27 @@
       }
     },
     {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T13:02:50.000Z",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "source": "The Register",
+      "publishedAt": "2026-12-24T13:30:00.000Z",
+      "summary": "The carrier didn’t ask for a PIN",
       "categories": [
-        "Zero Day",
-        "Vulnerability",
-        "AI Security"
+        "News"
       ],
       "tags": [],
       "cves": [],
       "kev": false,
       "poc": false,
-      "severity": "medium",
+      "severity": "news",
       "breaking": false,
       "readTimeMin": 1,
       "aiSummary": {
-        "summary": "PaperCut has warned that hackers are utilizing AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF printing servers. These zero-day attacks target internet-exposed instances of the software.",
-        "whyItMatters": "The use of AI to assist in zero-day exploitation represents an escalation in automated cyber attacks against enterprise infrastructure.",
-        "affected": [
-          "PaperCut NG",
-          "PaperCut MF"
-        ],
-        "action": "Update PaperCut servers immediately and restrict internet exposure.",
-        "risk": "Critical",
+        "summary": "A hacker couple successfully hijacked a CEO's business phone number by manipulating a customer service representative. The mobile carrier failed to request a security PIN during the unauthorized transfer.",
+        "whyItMatters": "This highlights a severe vulnerability in mobile carrier authentication processes that allows attackers to bypass standard security controls through social engineering.",
+        "affected": [],
+        "action": "Implement strict verification protocols and account lockouts for phone number porting.",
+        "risk": "Medium",
         "relatedCves": [],
         "source": "ai"
       }
@@ -996,36 +1132,6 @@
         "affected": [],
         "action": "Monitor threat intelligence updates regarding The Com.",
         "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-24T10:50:25.000Z",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [
-        "Windows"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Microsoft has warned users about an unpatched vulnerability in the Server Message Block protocol that allows unauthorized access to shared files. Attackers can exploit this flaw without valid credentials to read, modify, or delete sensitive data.",
-        "whyItMatters": "This flaw poses a severe risk to network file shares because it allows unauthenticated data manipulation before an official patch is available.",
-        "affected": [
-          "Windows SMB"
-        ],
-        "action": "Implement the mitigations shared by Microsoft immediately.",
-        "risk": "Critical",
         "relatedCves": [],
         "source": "ai"
       }
@@ -2604,6 +2710,32 @@
       }
     },
     {
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "source": "The Register",
+      "publishedAt": "2026-12-22T22:48:00.000Z",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "categories": [
+        "AI Security"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "An opinion piece advises readers to critically evaluate exaggerated claims about artificial intelligence by considering the motivations of the sources. It aims to alleviate public anxiety surrounding the rapid advancement and unpredictable nature of AI technologies.",
+        "whyItMatters": "It addresses the psychological impact of AI hype and misinformation on the general public.",
+        "affected": [],
+        "action": "Evaluate AI claims critically.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "source": "Dark Reading",
@@ -3007,6 +3139,37 @@
       }
     },
     {
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "source": "The Register",
+      "publishedAt": "2026-12-22T12:18:08.000Z",
+      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "categories": [
+        "Zero Day",
+        "Vulnerability"
+      ],
+      "tags": [
+        "Apple"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Apple has addressed a new iPhone zero-day exploit uncovered with the help of OpenAI and Citizen Lab just before the holidays. However, a publicly disclosed sandbox escape vulnerability remains unpatched.",
+        "whyItMatters": "Active zero-day exploits threaten user devices before patches can be applied, making timely updates critical.",
+        "affected": [
+          "iPhone"
+        ],
+        "action": "Update iOS to the latest version immediately.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
@@ -3040,6 +3203,36 @@
           "CVE-2026-138442",
           "CVE-2026-14545"
         ],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "source": "The Register",
+      "publishedAt": "2026-12-22T11:26:00.000Z",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "categories": [
+        "AI Security"
+      ],
+      "tags": [
+        "Ivanti"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Ivanti has taken its IT service management cloud offline following an AI-powered attack that utilized stolen application credentials. The threat actors used these credentials to compromise customers' Microsoft environments.",
+        "whyItMatters": "This incident exposes customer environments to unauthorized access via compromised cloud credentials, necessitating immediate operational shutdowns.",
+        "affected": [
+          "Ivanti IT service management cloud"
+        ],
+        "action": "Disconnect affected cloud services and review access credentials immediately.",
+        "risk": "Critical",
+        "relatedCves": [],
         "source": "ai"
       }
     },
@@ -3437,6 +3630,32 @@
         "whyItMatters": "Staying informed about daily threat intelligence and vulnerability advisories is critical for maintaining proactive organizational defense postures.",
         "affected": [],
         "action": "Listen to the daily podcast for the latest threat briefings.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+      "source": "The Register",
+      "publishedAt": "2026-12-22T00:02:45.000Z",
+      "summary": "All of those 'we don't hurt people' claims seem a little suspect",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Two additional individuals have been publicly linked to the ShinyHunters cybercrime group amidst dramatic accusations involving a murder-for-hire plot. The allegations reveal an escalating and dangerous conflict surrounding a former Google threat hunter.",
+        "whyItMatters": "It highlights an unprecedented escalation of real-world violence and criminal behavior associated with high-profile threat intelligence investigations.",
+        "affected": [],
+        "action": "Monitor ongoing law enforcement investigations regarding the alleged plot.",
         "risk": "News",
         "relatedCves": [],
         "source": "ai"
@@ -5559,247 +5778,6 @@
         "risk": "High",
         "relatedCves": [],
         "source": "heuristic"
-      }
-    },
-    {
-      "title": "Hacking the Law",
-      "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "source": "Schneier on Security",
-      "publishedAt": "2026-12-16T12:02:57.000Z",
-      "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.\nSomeone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 2",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A researcher has used the LEAN proof assistant to identify legal loopholes within the United States tax code. This experiment demonstrates the growing capability of automated tools to analyze and exploit complex rule systems like tax law.",
-        "whyItMatters": "It highlights the potential for automated systems to find complex exploits not just in software, but in legal and regulatory frameworks.",
-        "affected": [],
-        "action": "Monitor developments in automated legal and regulatory analysis.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Supporting the UK through the migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
-      "source": "NCSC UK",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
-      "categories": [
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The UK's National Cyber Security Centre is launching new initiatives to help organizations migrate to post-quantum cryptography. This guidance aims to prepare critical infrastructure and businesses for future quantum computing threats.",
-        "whyItMatters": "Organizations must upgrade their cryptographic defenses now to protect sensitive data from future quantum decryption capabilities.",
-        "affected": [],
-        "action": "Review organizational preparedness for post-quantum cryptography migration.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-      "source": "Talos Intelligence",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-      "categories": [
-        "Research"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "Not specified"
-        ],
-        "risk": "News",
-        "action": "No action required; informational.",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "link": "https://securelist.com/python-pickle-exploitation/122317/",
-      "source": "Kaspersky Securelist",
-      "publishedAt": "2026-12-16T08:00:30.000Z",
-      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-      "categories": [
-        "Vulnerability",
-        "AI Security"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Threat actors are exploiting Python's pickle format to achieve stealthy code execution through infected AI models hosted on Hugging Face. The attack vectors also involve hidden threats within PyInstaller files, presenting significant security challenges for developers and users of machine learning components.",
-        "whyItMatters": "This technique allows malicious actors to execute arbitrary code silently on victim systems via trusted AI and packaging formats.",
-        "affected": [
-          "Hugging Face AI models using Python pickle",
-          "PyInstaller"
-        ],
-        "action": "Audit and verify the security of all downloaded AI models and packaging files before execution.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "publishedAt": "2026-12-16T03:00:29.000Z",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
-      "categories": [
-        "AI Security",
-        "Government"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "The proliferation of easy-to-use AI-based cyberattack platforms has caused a torrent of data breaches and tech outages across corporate America and the U.S. government. Security experts are warning organizations about the rising risks associated with these new tools.",
-        "whyItMatters": "Accessible AI attack tools are rapidly exploiting existing technological vulnerabilities, resulting in widespread data breaches and outages.",
-        "affected": [],
-        "action": "Audit and remediate existing technology debt immediately.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:30.000Z",
-      "summary": "Bulletin ID: 2026-219-AWS\n Publication Date: 12/15/2026 12:00 PM PST\n \nDescription:\n \nWe identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but ",
-      "categories": [
-        "Vulnerability",
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [
-        "CVE-2026-151630"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A security vulnerability, designated as CVE-2026-151630, has been identified in the Gen1 to Gen2 migration storage generator within the AWS Amplify CLI. The flaw involves improper preservation of per-user storage permissions during the migration process.",
-        "whyItMatters": "This vulnerability could lead to unauthorized access or misconfiguration of user storage permissions following a migration to Gen2.",
-        "affected": [
-          "AWS Amplify CLI versions 14.4.0 up to the affected limit"
-        ],
-        "action": "Update the AWS Amplify CLI to a patched version once available.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2026-151630"
-        ],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:25:13.000Z",
-      "summary": "Bulletin ID: 2026-218-AWS\n Publication Date: 12/15/2026 11:30 AM PST\n \nDescription:\n \nWe are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recom",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A security bulletin has been released addressing nine authorization, authentication, and server-side request forgery issues in Loom for AWS. Upgrading to version 1.10.3 or later resolves all of these identified vulnerabilities.",
-        "whyItMatters": "Unpatched authorization and request forgery flaws in cloud-integrated tools can allow attackers to gain unauthorized access and compromise internal systems.",
-        "affected": [
-          "Loom for AWS < 1.10.3"
-        ],
-        "action": "Upgrade Loom for AWS to version 1.10.3 or later immediately.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
-      "source": "AWS Security Bulletins",
-      "publishedAt": "2026-12-15T21:24:53.000Z",
-      "summary": "Bulletin ID: 2026-217-AWS\n Publication Date: 12/15/2026 11:00 AM PST\n \nDescription:\n \nWe identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An aut",
-      "categories": [
-        "Vulnerability",
-        "Cloud"
-      ],
-      "tags": [
-        "AWS"
-      ],
-      "cves": [
-        "CVE-2026-151562",
-        "CVE-2026-152803",
-        "CVE-2026-152804"
-      ],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "AWS released a security bulletin addressing multiple API authentication and authorization issues in the Media Resource Manager. Specifically, CVE-2026-151562 involves a vulnerability in the Cognito user pool configuration for versions prior to 1.0.4.",
-        "whyItMatters": "Unauthenticated attackers could potentially exploit these flaws to bypass security controls and access sensitive media resources.",
-        "affected": [
-          "Media Resource Manager versions before 1.0.4"
-        ],
-        "action": "Update Media Resource Manager to version 1.0.4 or later.",
-        "risk": "High",
-        "relatedCves": [
-          "CVE-2026-151562",
-          "CVE-2026-152803",
-          "CVE-2026-152804"
-        ],
-        "source": "ai"
       }
     }
   ]
