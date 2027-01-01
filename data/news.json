@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2027-01-01T12:45:47.472Z",
+  "updatedAt": "2027-01-01T20:52:22.670Z",
   "items": [
+    {
+      "title": "DSA-6744-1 libimage-exiftool-perl - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2027/msg00001.html",
+      "source": "Debian Security",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "summary": "Two vulnerabilities were discovered in ExifTool, a Perl library and\ncommand-line tool for reading and writing metadata in multimedia files.\nAn attacker could use a specially crafted file to execute arbitrary Perl\ncode wi",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Two vulnerabilities have been discovered in the libimage-exiftool-perl library used for reading and writing multimedia file metadata. An attacker could exploit these flaws by supplying a specially crafted file to execute arbitrary Perl code.",
+        "whyItMatters": "Successful exploitation of these vulnerabilities could allow attackers to execute arbitrary code on systems processing untrusted multimedia files.",
+        "affected": [
+          "libimage-exiftool-perl"
+        ],
+        "action": "Update the libimage-exiftool-perl package to the latest security release.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "publishedAt": "2027-01-01T13:31:39.000Z",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "categories": [
+        "Vulnerability",
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A new iOS exploit kit called d0wnp0ur has been discovered targeting vulnerable iPhones through hacked websites. The attackers use this malware to steal session cookies and successfully hijack users' online accounts.",
+        "whyItMatters": "It matters because account hijacking via stolen session cookies allows attackers to bypass standard credentials and multi-factor authentication, leading to complete unauthorized access to personal accounts.",
+        "affected": [
+          "iOS 27"
+        ],
+        "action": "Update your iOS device to the latest patched version and avoid visiting untrusted or compromised websites.",
+        "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "link": "https://isc.sans.edu/diary/rss/33666",
+      "source": "SANS ISC",
+      "publishedAt": "2027-01-01T13:20:57.000Z",
+      "summary": "Introduction",
+      "categories": [
+        "Malware"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 2,
+      "aiSummary": {
+        "summary": "A malicious website has been identified impersonating a legitimate software company to distribute malware to unsuspecting users. This deceptive tactic is commonly used by threat actors to trick individuals into downloading malicious payloads.",
+        "whyItMatters": "Users visiting the imposter site risk downloading malware that can compromise their devices and personal data.",
+        "affected": [],
+        "action": "Avoid visiting the impersonating site and verify software download sources.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
     {
       "title": "The 30-minute New Year security reset",
       "link": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
@@ -1516,32 +1600,6 @@
       }
     },
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T15:26:18.000Z",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "categories": [
-        "Malware"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Attackers utilizing SynkLoader malware variants in fraudulent IT support campaigns successfully exfiltrated over 43GB of organizational data to the cloud in approximately 80 minutes. This rapid data theft highlights the extreme velocity and efficiency of modern social engineering operations.",
-        "whyItMatters": "It demonstrates how quickly threat actors can extract massive volumes of sensitive data once they gain initial access through social engineering.",
-        "affected": [],
-        "action": "Implement strict identity verification procedures for IT support requests and monitor for anomalous outbound cloud data transfers.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
       "source": "Dark Reading",
@@ -2877,35 +2935,6 @@
       }
     },
     {
-      "title": "DSA-6736-1 xen - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00660.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Multiple vulnerabilities have been discovered in the Xen hypervisor,\nwhich could result in privilege escalation, denial of service or\ninformation disclosure.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6736-1",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple vulnerabilities have been discovered in the Xen hypervisor,\nwhich could result in privilege escalation, denial of service or\ninformation disclosure.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6736-1",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Anthropic under fire for hoovering up metadata on Claude users",
       "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
       "source": "The Register",
@@ -3302,6 +3331,32 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-28T11:00:16.000Z",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect t",
+      "categories": [
+        "Malware"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky researchers have analyzed various methods malware uses to communicate with command and control (C2) servers, ranging from common techniques like beaconing to rarer approaches. The report details how these communication channels operate in real-world attacks and provides insights into how defenders can detect them.",
+        "whyItMatters": "Understanding C2 communication methods is crucial for security teams to effectively detect and disrupt active malware infections.",
+        "affected": [],
+        "action": "Review the Kaspersky report to improve detection mechanisms for malicious C2 traffic.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -3806,6 +3861,35 @@
       }
     },
     {
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-24T08:00:08.000Z",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "Windows",
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky details the development and problem-solving process behind the logic used in their Vulnerability Management product to detect Windows and Linux operating system vulnerabilities. The article highlights the specific engineering challenges faced while building this vulnerability detection capability.",
+        "whyItMatters": "Understanding how security vendors detect OS vulnerabilities provides insight into the reliability and methodology of enterprise vulnerability management tools.",
+        "affected": [],
+        "action": "Read the article to understand Kaspersky's vulnerability detection methodology.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "2026 Wrapped: Unit 42 Insights Edition",
       "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
       "source": "Unit 42",
@@ -4034,6 +4118,34 @@
       }
     },
     {
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-23T10:00:34.000Z",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A Kaspersky GERT expert analyzed a Web3 security incident involving the Verus-Ethereum bridge. The attack exploited valid notary signatures, differing parsers, and weak value checks, resulting in millions of dollars in losses.",
+        "whyItMatters": "It demonstrates how inconsistencies in cross-chain bridge parsers and weak validation logic can lead to catastrophic financial losses even when cryptographic signatures are technically valid.",
+        "affected": [
+          "Verus-Ethereum bridge"
+        ],
+        "action": "Review cross-chain bridge parser implementations and strengthen value validation checks.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
       "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
       "source": "Infosecurity Magazine",
@@ -4140,32 +4252,6 @@
         "whyItMatters": "Understanding emerging threat groups like ARTEX is crucial for anticipating potential cyberattacks and unauthorized network access.",
         "affected": [],
         "action": "Monitor threat intelligence feeds for updates regarding ARTEX.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 (Wed, Dec 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33652",
-      "source": "SANS ISC",
-      "publishedAt": "2026-12-23T02:00:02.000Z",
-      "summary": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "This podcast episode from the Internet Storm Center provides a daily cybersecurity threat briefing and analysis. It covers current vulnerabilities and operational security updates for Wednesday, December 23rd, 2026.",
-        "whyItMatters": "Staying informed on daily threat intelligence helps security professionals anticipate emerging attacks and prioritize patching efforts.",
-        "affected": [],
-        "action": "Listen to the podcast for the latest daily threat intelligence updates.",
         "risk": "News",
         "relatedCves": [],
         "source": "ai"
@@ -4519,6 +4605,32 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-22T08:00:17.000Z",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A Kaspersky expert has developed an experimental algorithm that uses the Drosophila connectome to detect TOAD attacks and vishing emails. The research explores whether mapping a fly's brain can improve the identification of social engineering threats.",
+        "whyItMatters": "This research represents an unconventional cross-disciplinary approach to improving email threat detection using biological neural maps.",
+        "affected": [],
+        "action": "Monitor ongoing research developments.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -4897,6 +5009,32 @@
       }
     },
     {
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-21T10:00:34.000Z",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky discusses its hands-on experience in deploying and evolving Security Information and Event Management (SIEM) operations. The article covers choosing log sources, setting up correlation rules, and maintaining quality control.",
+        "whyItMatters": "It provides foundational guidance for organizations looking to optimize their SIEM deployments and incident detection capabilities.",
+        "affected": [],
+        "action": "Review the suggested SIEM operations checklist.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
       "source": "WeLiveSecurity",
@@ -5210,6 +5348,37 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "A new Rekoobe variant seen in the wild",
+      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-18T08:00:20.000Z",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "categories": [
+        "Malware",
+        "Open Source"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky GERT has discovered a new variant of the Rekoobe backdoor that specifically targets Linux systems. This malware is based on the open-source Tiny SHell, utilizes XOR and AES encryption, and modifies the SELinux context.",
+        "whyItMatters": "This stealthy backdoor poses a significant threat to Linux environments by evading traditional detection methods through encryption and context manipulation.",
+        "affected": [
+          "Linux"
+        ],
+        "action": "Monitor Linux systems for unauthorized SELinux context changes and unknown backdoor activity.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -5617,183 +5786,6 @@
           "CVE-2026-149929"
         ],
         "source": "heuristic"
-      }
-    },
-    {
-      "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
-      "link": "https://azure.microsoft.com/updates?id=583641",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-17T19:46:21.000Z",
-      "summary": "Announcing the GA of 'Service Tags as inbound rules'\r\nsupport for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in\r\nAzure network security perimeter i",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Microsoft has announced the general availability of Service Tags for inbound access rules within Azure network security perimeters. This feature extends support to third-party resources for enhanced network traffic management.",
-        "whyItMatters": "It improves cloud infrastructure security and management by allowing fine-grained inbound access controls for third-party resources.",
-        "affected": [
-          "Azure network security perimeter"
-        ],
-        "action": "Review Azure network security perimeter configurations to utilize Service Tags for inbound access rules.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
-      "source": "Cisco PSIRT",
-      "publishedAt": "2026-12-17T19:43:20.000Z",
-      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, re",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Cisco"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall ASA and FTD software could allow unauthenticated attackers to exploit the systems. Cisco has been made aware of these security issues affecting their firewall products.",
-        "whyItMatters": "Unauthenticated remote access vulnerabilities in enterprise firewalls pose a critical risk of network compromise and unauthorized access.",
-        "affected": [
-          "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
-          "Cisco Secure Firewall Threat Defense (FTD) Software"
-        ],
-        "action": "Check Cisco advisories and apply available patches immediately.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Pour one out for our incident response friends",
-      "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-      "source": "Talos Intelligence",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-      "categories": [
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A recent newsletter discusses the growing trend of AOF-based cyber attacks and their impact on incident responders. It offers strategies for managing stress and maintaining sanity in this challenging new operational reality.",
-        "whyItMatters": "As automated and sophisticated attack vectors like AOF increase, incident responders face unprecedented burnout and stress.",
-        "affected": [],
-        "action": "Review the newsletter for strategies on supporting incident responders.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-      "link": "https://azure.microsoft.com/updates?id=583435",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-17T18:17:28.000Z",
-      "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex,\r\nand Cursor migrates .NET applications from System.Data.SqlClient to\r\nMicrosoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions.\r\nIt builds a ",
-      "categories": [
-        "AI Security",
-        "Open Source"
-      ],
-      "tags": [
-        "GitHub"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A new AI skill for coding assistants like GitHub Copilot, Claude Code, Codex, and Cursor has been launched to automate the migration of .NET applications to Microsoft.Data.SqlClient. It also facilitates upgrading older versions of Microsoft.Data.SqlClient.",
-        "whyItMatters": "It streamlines the modernization of database connection libraries in .NET applications, reducing technical debt and security risks associated with deprecated drivers.",
-        "affected": [
-          "System.Data.SqlClient",
-          "Microsoft.Data.SqlClient"
-        ],
-        "action": "Use the AI skill to evaluate and upgrade your .NET applications to the latest Microsoft.Data.SqlClient.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
-      "link": "https://azure.microsoft.com/updates?id=571509",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-17T16:34:18.000Z",
-      "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to pr",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Change Data Capture (CDC) is now available in public preview for elastic clusters in Azure Database for PostgreSQL. This feature allows users to capture and stream inserts, updates, and deletes from distributed PostgreSQL tables to downstream systems.",
-        "whyItMatters": "It enables real-time data streaming and integration for distributed PostgreSQL databases in Azure.",
-        "affected": [
-          "Azure Database for PostgreSQL elastic clusters"
-        ],
-        "action": "Evaluate the new CDC public preview feature for your Azure PostgreSQL elastic clusters.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
-      "link": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
-      "source": "Rapid7",
-      "publishedAt": "2026-12-17T15:16:35.000Z",
-      "summary": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7.\nWhen the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted requ",
-      "categories": [
-        "Zero Day",
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Rapid7 security leaders faced an overnight disclosure of the zero-day NemesIIS vulnerability on December 9. The threat involved a specially crafted request capable of compromising systems globally.",
-        "whyItMatters": "Zero-day vulnerabilities like NemesIIS pose an immediate and severe risk of exploitation before patches can be deployed.",
-        "affected": [],
-        "action": "Implement continuous red teaming and monitor for NemesIIS exploit attempts.",
-        "risk": "Critical",
-        "relatedCves": [],
-        "source": "ai"
       }
     }
   ]
