@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2027-01-02T16:15:35.656Z",
+  "updatedAt": "2027-01-02T20:45:21.992Z",
   "items": [
+    {
+      "title": "Foxit cyberattack exposes credentials for up to 5,000 organizations",
+      "link": "https://www.bleepingcomputer.com/news/security/foxit-cyberattack-exposes-credentials-for-up-to-5-000-organizations/",
+      "source": "BleepingComputer",
+      "publishedAt": "2027-01-02T20:28:58.000Z",
+      "summary": "PDF software company Foxit has disclosed a cyberattack affecting multiple services, with hackers potentially accessing authentication credentials for up to 5,000 customer organizations. [...]",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "PDF software company Foxit disclosed a cyberattack that compromised multiple services and potentially exposed customer authentication credentials. The breach impacts up to 5,000 customer organizations whose credentials may have been accessed by hackers.",
+        "whyItMatters": "Exposed credentials of thousands of organizations create a severe risk of downstream account takeovers and secondary intrusions.",
+        "affected": [
+          "Foxit PDF software services"
+        ],
+        "action": "Reset your Foxit account credentials immediately and review associated systems for unauthorized access.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+      "link": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-02T17:10:18.000Z",
+      "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and p",
+      "categories": [
+        "Vulnerability",
+        "AI Security",
+        "Open Source"
+      ],
+      "tags": [
+        "GitHub"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "ProjectDiscovery disclosed that AI agents from its Neo autonomous AI security platform successfully identified and exploited GitHub Actions vulnerabilities to achieve remote code execution in the cloud. This demonstration highlights the capability of autonomous AI tools to chain complex security flaws.",
+        "whyItMatters": "It demonstrates that autonomous AI agents can effectively discover and chain vulnerabilities to achieve high-impact cloud compromise, signaling a shift in how attacks may be automated.",
+        "affected": [
+          "GitHub Actions"
+        ],
+        "action": "Review and secure GitHub Actions configurations to prevent potential automated exploitation.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
     {
       "title": "Roblox warns of malicious games that can hack players' Windows PCs",
       "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
@@ -54,6 +114,35 @@
         "affected": [],
         "action": "None required.",
         "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "source": "The Hacker News",
+      "publishedAt": "2027-01-02T15:34:53.000Z",
+      "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account,",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Foxit is investigating unauthorized activity affecting several products, including Foxit eSign and Foxit Account. The breach may have exposed identity provider credentials for up to 5,000 organizations.",
+        "whyItMatters": "Compromised identity provider credentials could allow unauthorized access to corporate environments and sensitive data across thousands of organizations.",
+        "affected": [
+          "Foxit eSign",
+          "Foxit Account"
+        ],
+        "action": "Change your Foxit Account password immediately.",
+        "risk": "High",
         "relatedCves": [],
         "source": "ai"
       }
@@ -196,6 +285,35 @@
         ],
         "action": "Update your iOS device immediately and avoid visiting untrusted websites.",
         "risk": "Critical",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
+      "title": "DSA-6745-1 srt - security update",
+      "link": "https://lists.debian.org/debian-security-announce/2027/msg00002.html",
+      "source": "Debian Security",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "summary": "Two security vulnerabilities were discovered in SRT, a latency-aware\nUDP streaming library, which could result in denial of service.\n\n\nhttps://security-tracker.debian.org/tracker/DSA-6745-1",
+      "categories": [
+        "Vulnerability",
+        "Vendor Advisory"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Two security vulnerabilities have been discovered in the SRT latency-aware UDP streaming library. These flaws could potentially be exploited to cause a denial of service.",
+        "whyItMatters": "Unpatched denial of service vulnerabilities in streaming libraries can disrupt critical broadcast and data transmission services.",
+        "affected": [
+          "SRT"
+        ],
+        "action": "Update the SRT package to the latest security version.",
+        "risk": "Medium",
         "relatedCves": [],
         "source": "ai"
       }
@@ -388,63 +506,6 @@
           "Nuclei templates"
         ],
         "action": "Review and audit recent Nuclei templates for any unauthorized or credential-stealing code.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-      "source": "The Hacker News",
-      "publishedAt": "2027-01-01T10:32:44.000Z",
-      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop",
-      "categories": [
-        "News"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Anthropic admitted to unintentionally sharing Claude chat, project, and artifact titles with the fraud prevention platform Sift for over two years. This data sharing discovery follows the recent removal of a fingerprinting module from the Claude Desktop application.",
-        "whyItMatters": "This incident exposes a significant, prolonged privacy breach involving sensitive user interactions shared with a third-party platform without explicit consent.",
-        "affected": [
-          "Claude"
-        ],
-        "action": "Review your account privacy settings and monitor for updates regarding data handling policies.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "source": "The Hacker News",
-      "publishedAt": "2027-01-01T07:02:29.000Z",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers ",
-      "categories": [
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Foxit has confirmed a cyber attack targeting its systems and Admin Console following reports of mass malicious sign-ins to its PDF SSO applications. The company is actively urging Microsoft Entra users to revoke affected application secrets.",
-        "whyItMatters": "This breach compromises identity and access management for Foxit services, potentially allowing unauthorized access to corporate environments.",
-        "affected": [
-          "Foxit Admin Console",
-          "Foxit PDF SSO applications"
-        ],
-        "action": "Revoke Microsoft Entra application secrets immediately.",
         "risk": "High",
         "relatedCves": [],
         "source": "ai"
@@ -1239,38 +1300,6 @@
         "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
         "affected": [
           "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-31T08:15:23.000Z",
-      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "categories": [
-        "Vulnerability"
-      ],
-      "tags": [
-        "Linux",
-        "macOS"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Linux",
-          "macOS"
         ],
         "action": "Review advisory for affected versions and patch on your normal cycle.",
         "risk": "Medium",
@@ -2957,35 +2986,6 @@
       }
     },
     {
-      "title": "DSA-6737-1 pound - security update",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00661.html",
-      "source": "Debian Security",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Two security vulnerabilities were discovered in Pound, a reverse proxy,\nload balancer and HTTPS front-end for Web servers, which could result in\na BasicAuth bypass or incomplete enforcement of TrustedIP restrictions.\n\n\nh",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Two security vulnerabilities were discovered in Pound, a reverse proxy,\nload balancer and HTTPS front-end for Web servers, which could result in\na BasicAuth bypass or incomplete enforcement of TrustedIP restrictions.\n\n\nh",
-        "whyItMatters": "Worth tracking; patch during normal maintenance windows.",
-        "affected": [
-          "Not specified"
-        ],
-        "action": "Review advisory for affected versions and patch on your normal cycle.",
-        "risk": "Medium",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
       "title": "Anthropic under fire for hoovering up metadata on Claude users",
       "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
       "source": "The Register",
@@ -3382,6 +3382,32 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-28T11:00:16.000Z",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect t",
+      "categories": [
+        "Malware"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky experts have published an analysis of various command and control (C2) communication methods used by malware, ranging from common techniques like proxies and beaconing to rare ones such as LOLC2 and dead drop resolvers. The report details how attackers utilize these diverse methods in real-world attacks and provides guidance on how to detect them.",
+        "whyItMatters": "Understanding how malware communicates with C2 servers is essential for defenders to improve threat detection and disrupt attacker infrastructure.",
+        "affected": [],
+        "action": "Review the Kaspersky analysis to understand C2 communication methods and improve threat detection mechanisms.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -3886,6 +3912,35 @@
       }
     },
     {
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-24T08:00:08.000Z",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "categories": [
+        "Vulnerability"
+      ],
+      "tags": [
+        "Windows",
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "medium",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky has detailed the development and implementation logic behind its Vulnerability Management tool for detecting Windows and Linux operating system vulnerabilities. The article outlines the specific technical challenges the development team faced and the solutions they engineered.",
+        "whyItMatters": "Understanding how security vendors build vulnerability detection logic provides insight into the reliability and coverage of enterprise scanning tools.",
+        "affected": [],
+        "action": "Review vendor documentation for Kaspersky Vulnerability Management capabilities.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "2026 Wrapped: Unit 42 Insights Edition",
       "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
       "source": "Unit 42",
@@ -4111,6 +4166,34 @@
           "CVE-2026-125615"
         ],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-23T10:00:34.000Z",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "categories": [
+        "Incident Response"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A security incident involving the Verus-Ethereum bridge resulted in millions of dollars in losses due to valid notary signatures, differing parsers, and weak value checks. Kaspersky GERT experts analyzed how this Web3 vulnerability allowed a signed checkpoint to be interpreted in two different ways.",
+        "whyItMatters": "This incident highlights how parser discrepancies and weak validation in cross-chain bridges can lead to catastrophic financial losses despite valid cryptographic signatures.",
+        "affected": [
+          "Verus-Ethereum bridge"
+        ],
+        "action": "Review cross-chain bridge parsers and strengthen value validation checks.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -4576,6 +4659,32 @@
       }
     },
     {
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-22T08:00:17.000Z",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "A Kaspersky expert has developed an experimental algorithm utilizing the Drosophila connectome to detect TOAD attacks. This research explores whether mapping a fruit fly's brain can improve the identification of vishing emails.",
+        "whyItMatters": "It explores novel, bio-inspired approaches to improve the detection of sophisticated social engineering attacks.",
+        "affected": [],
+        "action": "Monitor ongoing research on bio-inspired cybersecurity detection methods.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "Prompt Injection is a Systems Security Problem",
       "link": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
       "source": "Bishop Fox",
@@ -4923,6 +5032,32 @@
       }
     },
     {
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-21T10:00:34.000Z",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "categories": [
+        "News"
+      ],
+      "tags": [],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky shares its hands-on experience deploying and evolving a SIEM system. The article details best practices for choosing log sources, configuring correlation rules, and maintaining quality control.",
+        "whyItMatters": "It provides a structured methodology for organizations to improve their threat detection and incident response operations.",
+        "affected": [],
+        "action": "Review the provided SIEM operations checklist to optimize your log management.",
+        "risk": "News",
+        "relatedCves": [],
+        "source": "ai"
+      }
+    },
+    {
       "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
       "source": "WeLiveSecurity",
@@ -5210,6 +5345,37 @@
         "risk": "News",
         "relatedCves": [],
         "source": "heuristic"
+      }
+    },
+    {
+      "title": "A new Rekoobe variant seen in the wild",
+      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "source": "Kaspersky Securelist",
+      "publishedAt": "2026-12-18T08:00:20.000Z",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "categories": [
+        "Malware",
+        "Open Source"
+      ],
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "kev": false,
+      "poc": false,
+      "severity": "news",
+      "breaking": false,
+      "readTimeMin": 1,
+      "aiSummary": {
+        "summary": "Kaspersky GERT has discovered a new variant of the Rekoobe backdoor actively targeting Linux systems. This malware is derived from the open-source Tiny SHell, utilizing XOR and AES encryption alongside SELinux context modification to evade detection.",
+        "whyItMatters": "This threat matters because it introduces advanced evasion techniques to compromise Linux environments, posing a stealthy risk to enterprise servers and systems.",
+        "affected": [
+          "Linux systems"
+        ],
+        "action": "Monitor Linux environments for unauthorized SELinux context changes and unknown Tiny SHell derivatives.",
+        "risk": "High",
+        "relatedCves": [],
+        "source": "ai"
       }
     },
     {
@@ -5617,182 +5783,6 @@
           "CVE-2026-149929"
         ],
         "source": "heuristic"
-      }
-    },
-    {
-      "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
-      "link": "https://azure.microsoft.com/updates?id=583641",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-17T19:46:21.000Z",
-      "summary": "Announcing the GA of 'Service Tags as inbound rules'\r\nsupport for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in\r\nAzure network security perimeter i",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Microsoft has announced the General Availability of Service Tags for inbound access rules within Azure network security perimeters. This feature extends support to third-party resources, enhancing network traffic management and security configuration options.",
-        "whyItMatters": "It improves the capability to secure and manage inbound traffic for third-party resources within Azure network security perimeters.",
-        "affected": [
-          "Azure network security perimeter"
-        ],
-        "action": "Review the new service tag capabilities for integration into your Azure network security architecture.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
-      "source": "Cisco PSIRT",
-      "publishedAt": "2026-12-17T19:43:20.000Z",
-      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, re",
-      "categories": [
-        "Vulnerability",
-        "Vendor Advisory"
-      ],
-      "tags": [
-        "Cisco"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Multiple vulnerabilities have been discovered in the remote access SSL VPN feature of Cisco Secure Firewall ASA and FTD software. These flaws could potentially allow an unauthenticated attacker to exploit the systems.",
-        "whyItMatters": "Unauthenticated remote access vulnerabilities in firewall software pose a severe risk of unauthorized network access and potential system compromise.",
-        "affected": [
-          "Cisco Secure Firewall ASA Software",
-          "Cisco Secure Firewall FTD Software"
-        ],
-        "action": "Check Cisco security advisories and apply available patches immediately.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Pour one out for our incident response friends",
-      "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-      "source": "Talos Intelligence",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-      "categories": [
-        "Incident Response"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "This newsletter discusses the emerging threat of AOF-based attacks in the current cybersecurity landscape. It also offers advice on how incident responders can cope with the stress of these new challenges and stay sane.",
-        "whyItMatters": "It highlights the increasing strain and evolving threat landscape that incident responders currently face.",
-        "affected": [],
-        "action": "Read the newsletter to learn coping strategies for incident responders.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-      "link": "https://azure.microsoft.com/updates?id=583435",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-17T18:17:28.000Z",
-      "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex,\r\nand Cursor migrates .NET applications from System.Data.SqlClient to\r\nMicrosoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions.\r\nIt builds a ",
-      "categories": [
-        "AI Security",
-        "Open Source"
-      ],
-      "tags": [
-        "GitHub"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex,\r\nand Cursor migrates .NET applications from System.Data.SqlClient to\r\nMicrosoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions.\r\nIt builds a ",
-        "whyItMatters": "Background context; no immediate action expected.",
-        "affected": [
-          "GitHub"
-        ],
-        "risk": "News",
-        "action": "No action required; informational.",
-        "relatedCves": [],
-        "source": "heuristic"
-      }
-    },
-    {
-      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
-      "link": "https://azure.microsoft.com/updates?id=571509",
-      "source": "Azure Updates",
-      "publishedAt": "2026-12-17T16:34:18.000Z",
-      "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to pr",
-      "categories": [
-        "Cloud"
-      ],
-      "tags": [
-        "Azure"
-      ],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "news",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "Microsoft has announced the public preview of Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters. This feature allows users to capture and stream database modifications from distributed tables to downstream systems.",
-        "whyItMatters": "It enables real-time data streaming and synchronization for distributed PostgreSQL workloads in Azure.",
-        "affected": [
-          "Azure Database for PostgreSQL elastic clusters"
-        ],
-        "action": "Review the preview documentation to test CDC capabilities on your elastic clusters.",
-        "risk": "News",
-        "relatedCves": [],
-        "source": "ai"
-      }
-    },
-    {
-      "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
-      "link": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
-      "source": "Rapid7",
-      "publishedAt": "2026-12-17T15:16:35.000Z",
-      "summary": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7.\nWhen the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted requ",
-      "categories": [
-        "Zero Day",
-        "Vulnerability"
-      ],
-      "tags": [],
-      "cves": [],
-      "kev": false,
-      "poc": false,
-      "severity": "medium",
-      "breaking": false,
-      "readTimeMin": 1,
-      "aiSummary": {
-        "summary": "A zero-day vulnerability named NemesIIS was disclosed on December 9, prompting global concern among security leaders. Rapid7's Vector Command Pod used continuous red teaming to help contain the emerging threat.",
-        "whyItMatters": "It demonstrates how rapidly disclosed zero-day vulnerabilities can threaten organizations and highlights the importance of proactive defense measures like continuous red teaming.",
-        "affected": [],
-        "action": "Implement continuous red teaming and monitor for updates regarding the NemesIIS vulnerability.",
-        "risk": "High",
-        "relatedCves": [],
-        "source": "ai"
       }
     }
   ]
